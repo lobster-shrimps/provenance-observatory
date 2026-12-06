@@ -4,7 +4,7 @@
   "source_note": "generated from models.dev (MIT, github.com/sst/models.dev), joined with corpus.py",
   "corpus_version": "2026.07.2",
   "provider_count": 327,
-  "model_count": 9877,
+  "model_count": 9887,
   "providers": [
     {
       "provider_id": "302ai",
@@ -1543,7 +1543,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -1566,7 +1566,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -1588,7 +1588,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -1611,7 +1611,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -2552,7 +2552,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -3416,7 +3416,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -3438,7 +3438,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -3460,7 +3460,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -3482,7 +3482,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -7602,7 +7602,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -7625,7 +7625,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -7647,7 +7647,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -7670,7 +7670,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -8867,7 +8867,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -8890,7 +8890,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -11260,7 +11260,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -11283,7 +11283,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -11306,7 +11306,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -11328,7 +11328,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-05-13"
         },
         {
@@ -11350,7 +11350,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -11372,7 +11372,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -11395,7 +11395,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -12091,7 +12091,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-10",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-10"
         },
         {
@@ -13773,6 +13773,28 @@
           "last_updated": "2026-08-14"
         },
         {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 1.4,
+          "cost_output": 4.4,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-11-23",
+          "knowledge": "",
+          "last_updated": "2026-11-23"
+        },
+        {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "family": "kimi",
@@ -14864,6 +14886,49 @@
           "last_updated": "2026-10-19"
         },
         {
+          "id": "MiniMax/MiniMax-M4",
+          "name": "MiniMax-M4",
+          "family": "minimax-m",
+          "context": 1048576,
+          "max_output": 262144,
+          "cost_input": 0.748432,
+          "cost_output": 2.99373,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-03",
+          "knowledge": "",
+          "last_updated": "2026-12-03"
+        },
+        {
+          "id": "ZHIPU/GLM-5.3",
+          "name": "GLM-5.3",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 1.197492,
+          "cost_output": 4.191221,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-08-14",
+          "knowledge": "",
+          "last_updated": "2026-08-14"
+        },
+        {
           "id": "ZHIPU/GLM-5.3-Flash",
           "name": "GLM-5.3-Flash",
           "family": "glm-flash",
@@ -14886,6 +14951,29 @@
           "release_date": "2026-08-26",
           "knowledge": "",
           "last_updated": "2026-08-26"
+        },
+        {
+          "id": "ZHIPU/GLM-5.3-FlashX",
+          "name": "GLM-5.3-FlashX",
+          "family": "glm-flash",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 0.299373,
+          "cost_output": 1.047805,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-09-18",
+          "knowledge": "",
+          "last_updated": "2026-09-18"
         },
         {
           "id": "ZHIPU/GLM-5.4",
@@ -15202,6 +15290,52 @@
           "modalities_in": [
             "text",
             "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-10-23",
+          "knowledge": "",
+          "last_updated": "2026-10-23"
+        },
+        {
+          "id": "kimi/kimi-k3",
+          "name": "Kimi K3",
+          "family": "kimi",
+          "context": 1048576,
+          "max_output": 1048576,
+          "cost_input": 2.99373,
+          "cost_output": 14.968648,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-07-16",
+          "knowledge": "",
+          "last_updated": "2026-07-16"
+        },
+        {
+          "id": "kimi/kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "family": "kimi-pro",
+          "context": 1048576,
+          "max_output": 1048576,
+          "cost_input": 1.945924,
+          "cost_output": 10.178681,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -16038,6 +16172,29 @@
           "last_updated": "2026-05-29"
         },
         {
+          "id": "stepfun/step-5",
+          "name": "Step 5",
+          "family": "step",
+          "context": 1048576,
+          "max_output": 65536,
+          "cost_input": 1.047805,
+          "cost_output": 2.99373,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-01",
+          "knowledge": "",
+          "last_updated": "2026-12-01"
+        },
+        {
           "id": "tongyi-intent-detect-v3",
           "name": "Tongyi Intent Detect V3",
           "family": "tongyi",
@@ -16612,6 +16769,28 @@
           "release_date": "2026-08-14",
           "knowledge": "",
           "last_updated": "2026-08-14"
+        },
+        {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 0,
+          "cost_output": 0,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-11-23",
+          "knowledge": "",
+          "last_updated": "2026-11-23"
         },
         {
           "id": "happyhorse-1.1-i2v",
@@ -17220,6 +17399,28 @@
           "release_date": "2026-08-14",
           "knowledge": "",
           "last_updated": "2026-08-14"
+        },
+        {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 0,
+          "cost_output": 0,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-11-23",
+          "knowledge": "",
+          "last_updated": "2026-11-23"
         },
         {
           "id": "happyhorse-1.1-i2v",
@@ -19607,8 +19808,8 @@
           "id": "global.xai.grok-4.7",
           "name": "Grok 4.7 (Global)",
           "family": "grok",
-          "context": 500000,
-          "max_output": 500000,
+          "context": 524288,
+          "max_output": 524288,
           "cost_input": 2,
           "cost_output": 6,
           "modalities_in": [
@@ -22173,8 +22374,8 @@
           "id": "us.xai.grok-4.7",
           "name": "Grok 4.7 (US)",
           "family": "grok",
-          "context": 500000,
-          "max_output": 500000,
+          "context": 524288,
+          "max_output": 524288,
           "cost_input": 2.2,
           "cost_output": 6.6,
           "modalities_in": [
@@ -23893,7 +24094,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -23916,7 +24117,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -24050,7 +24251,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -24071,7 +24272,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-20",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2025-01-29"
         },
         {
@@ -24093,7 +24294,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -25996,7 +26197,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -26019,7 +26220,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -26042,7 +26243,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -26065,7 +26266,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -26088,7 +26289,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -28256,7 +28457,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -28279,7 +28480,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -28302,7 +28503,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -28325,7 +28526,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -28348,7 +28549,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -32836,6 +33037,28 @@
           "last_updated": "2026-09-02"
         },
         {
+          "id": "Qwen/Qwen4-35B-A3B-TEE",
+          "name": "Qwen4 35B A3B TEE",
+          "family": "qwen",
+          "context": 1048576,
+          "max_output": 65536,
+          "cost_input": 0.04,
+          "cost_output": 0.25,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-04",
+          "knowledge": "",
+          "last_updated": "2026-12-04"
+        },
+        {
           "id": "Qwen/Qwen4-Max",
           "name": "Qwen4 Max",
           "family": "qwen-max",
@@ -33009,13 +33232,13 @@
           "last_updated": "2026-10-17"
         },
         {
-          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
-          "name": "DeepSeek V4.1 Flash 1017 TEE",
-          "family": "deepseek-flash",
-          "context": 1048576,
-          "max_output": 393216,
-          "cost_input": 0.25,
-          "cost_output": 1.07,
+          "id": "google/gemma-4-26B-A4B-it-TEE",
+          "name": "Gemma 4 26B A4B IT TEE",
+          "family": "gemma",
+          "context": 262144,
+          "max_output": 65536,
+          "cost_input": 0.04,
+          "cost_output": 0.15,
           "modalities_in": [
             "text",
             "image"
@@ -33026,9 +33249,9 @@
           "open_weights": true,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-10-17",
-          "knowledge": "2025-05",
-          "last_updated": "2026-10-17"
+          "release_date": "2026-04-02",
+          "knowledge": "",
+          "last_updated": "2026-04-02"
         },
         {
           "id": "google/gemma-4-31B-turbo-TEE",
@@ -33142,6 +33365,28 @@
           "release_date": "2026-08-14",
           "knowledge": "",
           "last_updated": "2026-08-14"
+        },
+        {
+          "id": "thinkingmachines/Inkling-2-Mini-TEE",
+          "name": "Inkling 2 Mini TEE",
+          "family": "inkling-mini",
+          "context": 262144,
+          "max_output": 65536,
+          "cost_input": 0.035,
+          "cost_output": 0.14,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-11-20",
+          "knowledge": "",
+          "last_updated": "2026-11-20"
         },
         {
           "id": "zai-org/GLM-5.1-TEE",
@@ -35210,7 +35455,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -35233,7 +35478,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -35255,7 +35500,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -35278,7 +35523,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -35301,7 +35546,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -35777,7 +36022,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -35798,7 +36043,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-20",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2025-01-29"
         },
         {
@@ -35820,7 +36065,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -40218,7 +40463,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -40241,7 +40486,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -40264,7 +40509,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -41757,7 +42002,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -43576,7 +43821,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -43599,7 +43844,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -43622,7 +43867,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -43645,7 +43890,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -43668,7 +43913,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -45145,6 +45390,28 @@
           "last_updated": "2026-02-04"
         },
         {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "family": "qwen",
+          "context": 1048576,
+          "max_output": 65536,
+          "cost_input": 0.061,
+          "cost_output": 0.368,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-04",
+          "knowledge": "",
+          "last_updated": "2026-12-04"
+        },
+        {
           "id": "voxtral-small-2507",
           "name": "voxtral-small-2507",
           "family": "voxtral-small",
@@ -45977,7 +46244,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -51810,7 +52077,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -51832,7 +52099,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -51854,7 +52121,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -52425,7 +52692,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-05",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-12-05"
         },
         {
@@ -52447,7 +52714,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -52469,7 +52736,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-20",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2025-01-29"
         },
         {
@@ -55535,7 +55802,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2023-11-06",
-          "knowledge": "2023-11",
+          "knowledge": "2023-12",
           "last_updated": "2024-04-09"
         },
         {
@@ -55558,7 +55825,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -55581,7 +55848,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -55604,7 +55871,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -55627,7 +55894,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -55650,7 +55917,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -55673,7 +55940,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -55696,7 +55963,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -57714,8 +57981,8 @@
           "family": "mistral-large",
           "context": 1048576,
           "max_output": 262144,
-          "cost_input": 2,
-          "cost_output": 6,
+          "cost_input": 0.7,
+          "cost_output": 2.1,
           "modalities_in": [
             "text",
             "image",
@@ -58242,7 +58509,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -58265,7 +58532,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-10",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-10"
         },
         {
@@ -62523,7 +62790,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -65031,7 +65298,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -65810,7 +66077,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -72343,7 +72610,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -74920,8 +75187,8 @@
           "family": "qwen",
           "context": 40960,
           "max_output": 32768,
-          "cost_input": 0.17,
-          "cost_output": 0.34,
+          "cost_input": 0.12,
+          "cost_output": 0.24,
           "modalities_in": [
             "text"
           ],
@@ -75044,10 +75311,10 @@
           "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
           "name": "Qwen3-Coder 480B-A35B Instruct",
           "family": "qwen-coder",
-          "context": 262144,
+          "context": 256000,
           "max_output": 65536,
-          "cost_input": 0.3,
-          "cost_output": 1,
+          "cost_input": 0.35,
+          "cost_output": 1.5,
           "modalities_in": [
             "text"
           ],
@@ -75283,8 +75550,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.079,
-          "cost_output": 0.116,
+          "cost_input": 0.083,
+          "cost_output": 0.122,
           "modalities_in": [
             "text",
             "image"
@@ -75327,8 +75594,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.109,
-          "cost_output": 0.815,
+          "cost_input": 0.113,
+          "cost_output": 0.85,
           "modalities_in": [
             "text",
             "image"
@@ -75756,8 +76023,8 @@
           "family": "deepseek-pro",
           "context": 1048576,
           "max_output": 393216,
-          "cost_input": 0.44292,
-          "cost_output": 1.5356,
+          "cost_input": 0.89,
+          "cost_output": 1.5069,
           "modalities_in": [
             "text"
           ],
@@ -75820,8 +76087,8 @@
           "family": "deepseek-flash",
           "context": 1048576,
           "max_output": 384000,
-          "cost_input": 0.02,
-          "cost_output": 0.2,
+          "cost_input": 0.051,
+          "cost_output": 0.25,
           "modalities_in": [
             "text",
             "image"
@@ -78047,7 +78314,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -78070,7 +78337,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -78093,7 +78360,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -78116,7 +78383,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -78587,7 +78854,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -82573,7 +82840,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -85563,6 +85830,29 @@
           "last_updated": "2026-08-03"
         },
         {
+          "id": "qwen4-35b-a3b-uncensored",
+          "name": "Qwen4 35B A3B Uncensored",
+          "family": "qwen",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 0.1886,
+          "cost_output": 0.9714,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-04",
+          "knowledge": "",
+          "last_updated": "2026-12-04"
+        },
+        {
           "id": "step-3-7-flash",
           "name": "Step 3.7 Flash",
           "family": "step-flash",
@@ -85584,28 +85874,6 @@
           "release_date": "2026-05-29",
           "knowledge": "2026-03-01",
           "last_updated": "2026-05-29"
-        },
-        {
-          "id": "step-5-preview",
-          "name": "Step 5 Preview",
-          "family": "step",
-          "context": 262144,
-          "max_output": 65536,
-          "cost_input": 1.14,
-          "cost_output": 2.86,
-          "modalities_in": [
-            "image",
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2026-09-16",
-          "knowledge": "",
-          "last_updated": "2026-09-20"
         },
         {
           "id": "whisper-1",
@@ -85794,8 +86062,8 @@
           "family": "ergo",
           "context": 1048568,
           "max_output": 131072,
-          "cost_input": 0.8,
-          "cost_output": 2.5,
+          "cost_input": 0.85,
+          "cost_output": 2.65,
           "modalities_in": [
             "text"
           ],
@@ -86710,10 +86978,10 @@
           "id": "deepseek/deepseek-chat",
           "name": "DeepSeek Chat",
           "family": "deepseek",
-          "context": 128000,
-          "max_output": 16000,
-          "cost_input": 0.2574,
-          "cost_output": 1.0287,
+          "context": 163840,
+          "max_output": 16384,
+          "cost_input": 0.32,
+          "cost_output": 0.89,
           "modalities_in": [
             "text"
           ],
@@ -86921,9 +87189,9 @@
           "name": "DeepSeek V4 Flash 0731",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 943718,
-          "cost_input": 0.0458,
-          "cost_output": 0.27,
+          "max_output": 384000,
+          "cost_input": 0.06,
+          "cost_output": 0.18,
           "modalities_in": [
             "text"
           ],
@@ -86965,8 +87233,8 @@
           "family": "deepseek-pro",
           "context": 1048576,
           "max_output": 393216,
-          "cost_input": 0.43278,
-          "cost_output": 1.5356,
+          "cost_input": 0.89,
+          "cost_output": 1.5069,
           "modalities_in": [
             "text"
           ],
@@ -88006,8 +88274,8 @@
           "family": "gemma",
           "context": 262144,
           "max_output": 235929,
-          "cost_input": 0.04704,
-          "cost_output": 0.16954,
+          "cost_input": 0.047,
+          "cost_output": 0.17,
           "modalities_in": [
             "image",
             "text",
@@ -88029,8 +88297,8 @@
           "family": "gemma",
           "context": 262144,
           "max_output": 16384,
-          "cost_input": 0.1,
-          "cost_output": 0.34,
+          "cost_input": 0.12,
+          "cost_output": 0.37,
           "modalities_in": [
             "image",
             "text",
@@ -89173,28 +89441,6 @@
           "last_updated": "2025-07-30"
         },
         {
-          "id": "mistralai/devstral-2512",
-          "name": "Devstral 2",
-          "family": "devstral",
-          "context": 262144,
-          "max_output": 209715,
-          "cost_input": 0.4,
-          "cost_output": 2,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2025-12-09",
-          "knowledge": "2025-12",
-          "last_updated": "2025-12-09"
-        },
-        {
           "id": "mistralai/ministral-14b",
           "name": "Mistral: Ministral 14B",
           "family": "ministral",
@@ -89328,50 +89574,6 @@
           "last_updated": "2025-12-02"
         },
         {
-          "id": "mistralai/mistral-large",
-          "name": "Mistral Large",
-          "family": "mistral-large",
-          "context": 128000,
-          "max_output": 102400,
-          "cost_input": 2,
-          "cost_output": 6,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2024-02-26",
-          "knowledge": "2024-11-30",
-          "last_updated": "2024-02-26"
-        },
-        {
-          "id": "mistralai/mistral-large-2407",
-          "name": "Mistral Large 2407",
-          "family": "mistral-large",
-          "context": 131072,
-          "max_output": 104857,
-          "cost_input": 2,
-          "cost_output": 6,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2024-07-24",
-          "knowledge": "2024-03-31",
-          "last_updated": "2024-07-24"
-        },
-        {
           "id": "mistralai/mistral-large-2512",
           "name": "Mistral Large 3",
           "family": "mistral-large",
@@ -89459,28 +89661,6 @@
           "release_date": "2024-07-18",
           "knowledge": "2024-07",
           "last_updated": "2024-07-18"
-        },
-        {
-          "id": "mistralai/mistral-saba",
-          "name": "Saba",
-          "family": "mistral",
-          "context": 32768,
-          "max_output": 26214,
-          "cost_input": 0.2,
-          "cost_output": 0.6,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2025-02-17",
-          "knowledge": "2024-09-30",
-          "last_updated": "2025-02-17"
         },
         {
           "id": "mistralai/mistral-small",
@@ -89590,28 +89770,6 @@
           "release_date": "2025-06-20",
           "knowledge": "2023-10-31",
           "last_updated": "2025-06-20"
-        },
-        {
-          "id": "mistralai/mixtral-8x22b-instruct",
-          "name": "Mixtral 8x22B Instruct",
-          "family": "mixtral",
-          "context": 65536,
-          "max_output": 52428,
-          "cost_input": 2,
-          "cost_output": 6,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2024-04-17",
-          "knowledge": "2024-01-31",
-          "last_updated": "2024-04-17"
         },
         {
           "id": "mistralai/pixtral-large-2502",
@@ -90205,72 +90363,6 @@
           "last_updated": "2025-08-18"
         },
         {
-          "id": "openai/gpt-3.5-turbo-0613",
-          "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-          "family": "gpt",
-          "context": 4095,
-          "max_output": 3685,
-          "cost_input": 1,
-          "cost_output": 2,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2024-01-25",
-          "knowledge": "",
-          "last_updated": "2024-01-25"
-        },
-        {
-          "id": "openai/gpt-3.5-turbo-16k",
-          "name": "OpenAI: GPT-3.5 Turbo 16k",
-          "family": "gpt",
-          "context": 16385,
-          "max_output": 4096,
-          "cost_input": 3,
-          "cost_output": 4,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2023-08-28",
-          "knowledge": "",
-          "last_updated": "2023-08-28"
-        },
-        {
-          "id": "openai/gpt-4",
-          "name": "GPT-4",
-          "family": "gpt",
-          "context": 8191,
-          "max_output": 4096,
-          "cost_input": 30,
-          "cost_output": 60,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2023-11-06",
-          "knowledge": "2023-11",
-          "last_updated": "2024-04-09"
-        },
-        {
           "id": "openai/gpt-4.1",
           "name": "GPT-4.1",
           "family": "gpt",
@@ -90290,7 +90382,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -90313,7 +90405,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -90336,7 +90428,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -90359,7 +90451,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -90382,7 +90474,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -90405,7 +90497,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -90428,7 +90520,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-05-13"
         },
         {
@@ -90451,7 +90543,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -90474,7 +90566,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -90497,7 +90589,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -90520,7 +90612,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -90543,7 +90635,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -90566,7 +90658,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -92048,7 +92140,7 @@
           "name": "GPT OSS 20B",
           "family": "gpt-oss",
           "context": 131072,
-          "max_output": 65536,
+          "max_output": 117964,
           "cost_input": 0.017,
           "cost_output": 0.085,
           "modalities_in": [
@@ -92126,7 +92218,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-05",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-12-05"
         },
         {
@@ -92149,7 +92241,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -92172,7 +92264,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -92194,7 +92286,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-20",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2025-01-29"
         },
         {
@@ -92217,7 +92309,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-10",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-10"
         },
         {
@@ -92240,7 +92332,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -93105,8 +93197,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 40960,
-          "cost_input": 0.04,
-          "cost_output": 0.059,
+          "cost_input": 0.039,
+          "cost_output": 0.057,
           "modalities_in": [
             "text",
             "image",
@@ -93422,8 +93514,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 235929,
-          "cost_input": 0.035,
-          "cost_output": 1.5,
+          "cost_input": 0.039,
+          "cost_output": 1.25,
           "modalities_in": [
             "text",
             "image",
@@ -94941,7 +95033,7 @@
         },
         {
           "id": "xiaomi/mimo-v2.6-flash-mopd",
-          "name": "MiMo-V2.6-Flash-MOPD",
+          "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
           "family": "mimo-flash",
           "context": 1048576,
           "max_output": 32768,
@@ -95651,8 +95743,8 @@
           "family": "deepseek",
           "context": 1048576,
           "max_output": 943718,
-          "cost_input": 0.0458,
-          "cost_output": 0.27,
+          "cost_input": 0.06,
+          "cost_output": 0.18,
           "modalities_in": [
             "text"
           ],
@@ -99058,6 +99150,28 @@
           "last_updated": "2026-12-03"
         },
         {
+          "id": "deepseek-v4.1-flash-abliterated",
+          "name": "DeepSeek V4.1 Flash Abliterated",
+          "family": "deepseek",
+          "context": 1048576,
+          "max_output": 1048576,
+          "cost_input": 0.3,
+          "cost_output": 1.2,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-05",
+          "knowledge": "",
+          "last_updated": "2026-12-05"
+        },
+        {
           "id": "deepseek-v4.1-flash-cyber",
           "name": "DeepSeek V4.1 Flash Cyber",
           "family": "deepseek",
@@ -99164,6 +99278,27 @@
           "release_date": "2026-12-01",
           "knowledge": "2026-05",
           "last_updated": "2026-12-01"
+        },
+        {
+          "id": "ergo-1.0-abliterated",
+          "name": "Amazon Ergo Abliterated",
+          "family": "ergo",
+          "context": 1048576,
+          "max_output": 1048576,
+          "cost_input": 2,
+          "cost_output": 6,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-05",
+          "knowledge": "",
+          "last_updated": "2026-12-05"
         },
         {
           "id": "fugu-max",
@@ -100111,7 +100246,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -100134,7 +100269,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -100156,7 +100291,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -100179,7 +100314,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -100202,7 +100337,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -101503,6 +101638,27 @@
           "last_updated": "2026-10-23"
         },
         {
+          "id": "kimi-k3.1-pro-abliterated",
+          "name": "Kimi K3.1 Pro Abliterated",
+          "family": "kimi-pro",
+          "context": 1048576,
+          "max_output": 1048576,
+          "cost_input": 5,
+          "cost_output": 28,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-05",
+          "knowledge": "",
+          "last_updated": "2026-12-05"
+        },
+        {
           "id": "kimi-k3.1-pro-highspeed",
           "name": "Kimi K3.1 Pro Highspeed",
           "family": "kimi-pro",
@@ -101545,6 +101701,27 @@
           "release_date": "2026-11-20",
           "knowledge": "",
           "last_updated": "2026-11-20"
+        },
+        {
+          "id": "kolibri-1",
+          "name": "Kolibri 1",
+          "family": "kolibri",
+          "context": 262144,
+          "max_output": 262144,
+          "cost_input": 0.08,
+          "cost_output": 0.33,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-10-03",
+          "knowledge": "2026-06-18",
+          "last_updated": "2026-10-03"
         },
         {
           "id": "ling-3.0-flash",
@@ -102329,7 +102506,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -105540,7 +105717,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -105563,7 +105740,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -105585,7 +105762,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -105608,7 +105785,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -105631,7 +105808,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -109146,6 +109323,72 @@
           "last_updated": "2025-08-05"
         },
         {
+          "id": "hetzner/glm-5.3",
+          "name": "GLM-5.3 (Hetzner)",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 0.74,
+          "cost_output": 2.97,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-08-14",
+          "knowledge": "",
+          "last_updated": "2026-08-14"
+        },
+        {
+          "id": "hetzner/glm-5.3-flash",
+          "name": "GLM-5.3 Flash (Hetzner)",
+          "family": "glm-flash",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 0.12,
+          "cost_output": 0.47,
+          "modalities_in": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-08-26",
+          "knowledge": "",
+          "last_updated": "2026-08-26"
+        },
+        {
+          "id": "hetzner/kolibri-1",
+          "name": "Kolibri 1 (Hetzner)",
+          "family": "kolibri",
+          "context": 262144,
+          "max_output": 131072,
+          "cost_input": 0.08,
+          "cost_output": 0.33,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-10-03",
+          "knowledge": "2026-06-18",
+          "last_updated": "2026-10-03"
+        },
+        {
           "id": "inference.net/deepseek-v4-flash",
           "name": "DeepSeek V4 Flash (Inference.net)",
           "family": "deepseek-flash",
@@ -110305,6 +110548,28 @@
           "last_updated": "2026-10-17"
         },
         {
+          "id": "morph/deepseek-v4.1-flash-abliterated",
+          "name": "DeepSeek V4.1 Flash Abliterated (morph)",
+          "family": "deepseek",
+          "context": 1048576,
+          "max_output": 393216,
+          "cost_input": 0.3,
+          "cost_output": 1.2,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-05",
+          "knowledge": "",
+          "last_updated": "2026-12-05"
+        },
+        {
           "id": "morph/deepseek-v4.1-flash-latest",
           "name": "DeepSeek V4.1 Flash Latest (morph)",
           "family": "deepseek",
@@ -110346,6 +110611,27 @@
           "release_date": "2026-12-01",
           "knowledge": "2026-05",
           "last_updated": "2026-12-01"
+        },
+        {
+          "id": "morph/ergo-1.0-abliterated",
+          "name": "Amazon Ergo Abliterated (morph)",
+          "family": "ergo",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 2,
+          "cost_output": 6,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-05",
+          "knowledge": "",
+          "last_updated": "2026-12-05"
         },
         {
           "id": "morph/glm-5.2",
@@ -110481,6 +110767,27 @@
           "release_date": "2026-10-23",
           "knowledge": "",
           "last_updated": "2026-10-23"
+        },
+        {
+          "id": "morph/kimi-k3.1-pro-abliterated",
+          "name": "Kimi K3.1 Pro Abliterated (morph)",
+          "family": "kimi-pro",
+          "context": 1048576,
+          "max_output": 1048576,
+          "cost_input": 5,
+          "cost_output": 28,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-05",
+          "knowledge": "",
+          "last_updated": "2026-12-05"
         },
         {
           "id": "novita/deepseek-v4-flash-0731",
@@ -111002,7 +111309,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -111025,7 +111332,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -111048,7 +111355,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -111071,7 +111378,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -111723,7 +112030,7 @@
           "reasoning": true,
           "tool_call": false,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -116015,7 +116322,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -116038,7 +116345,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -116061,7 +116368,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -116084,7 +116391,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -116530,7 +116837,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         }
       ]
@@ -119807,7 +120114,7 @@
           "reasoning": false,
           "tool_call": false,
           "release_date": "2023-11-06",
-          "knowledge": "2023-11",
+          "knowledge": "2023-12",
           "last_updated": "2024-04-09"
         },
         {
@@ -119853,7 +120160,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -119876,7 +120183,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -119899,7 +120206,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -119922,7 +120229,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -119945,7 +120252,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-05-13"
         },
         {
@@ -119968,7 +120275,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -119991,7 +120298,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -120014,7 +120321,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -120710,7 +121017,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-05",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-12-05"
         },
         {
@@ -120733,7 +121040,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -120754,7 +121061,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-20",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2025-01-29"
         },
         {
@@ -120777,7 +121084,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -124678,7 +124985,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -124701,7 +125008,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -132270,48 +132577,6 @@
           "last_updated": "2026-07-23"
         },
         {
-          "id": "inclusionai/ling-3.0-tiny",
-          "name": "Ling 3.0 Tiny",
-          "family": "ling-tiny",
-          "context": 262144,
-          "max_output": 32768,
-          "cost_input": 0.015,
-          "cost_output": 0.045,
-          "modalities_in": [
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2026-08-07",
-          "knowledge": "",
-          "last_updated": "2026-08-07"
-        },
-        {
-          "id": "inclusionai/ling-3.0-tiny:thinking",
-          "name": "Ling 3.0 Tiny Thinking",
-          "family": "ling-tiny",
-          "context": 262144,
-          "max_output": 32768,
-          "cost_input": 0.015,
-          "cost_output": 0.045,
-          "modalities_in": [
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2026-08-07",
-          "knowledge": "",
-          "last_updated": "2026-08-07"
-        },
-        {
           "id": "inclusionai/ling-3.1-flash",
           "name": "Ling 3.1 Flash",
           "family": "ling-flash",
@@ -134589,7 +134854,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -134612,7 +134877,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -134634,7 +134899,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -134656,7 +134921,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -134678,7 +134943,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -134700,7 +134965,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -135743,7 +136008,7 @@
           "reasoning": true,
           "tool_call": false,
           "release_date": "2024-12-05",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-12-05"
         },
         {
@@ -135764,8 +136029,29 @@
           "reasoning": true,
           "tool_call": false,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
+        },
+        {
+          "id": "orca/orcacyber-ergo-1.0",
+          "name": "OrcaCyber Ergo 1.0",
+          "family": "ergo",
+          "context": 1048064,
+          "max_output": 131072,
+          "cost_input": 1.5,
+          "cost_output": 4.5,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-03",
+          "knowledge": "",
+          "last_updated": "2026-12-03"
         },
         {
           "id": "orca/orcacyber-flash-1.0",
@@ -137462,8 +137748,8 @@
           "family": "qwen",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.15,
-          "cost_output": 0.7,
+          "cost_input": 0.0234,
+          "cost_output": 0.75,
           "modalities_in": [
             "text",
             "image",
@@ -137770,8 +138056,8 @@
           "family": "qwen",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.15,
-          "cost_output": 0.7,
+          "cost_input": 0.0234,
+          "cost_output": 0.75,
           "modalities_in": [
             "text",
             "image",
@@ -137948,6 +138234,27 @@
           "release_date": "2026-12-04",
           "knowledge": "",
           "last_updated": "2026-12-04"
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b-abliterated",
+          "name": "Qwen4 35B A3B Abliterated",
+          "family": "qwen",
+          "context": 524288,
+          "max_output": 32768,
+          "cost_input": 0.2,
+          "cost_output": 1.2,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-05",
+          "knowledge": "",
+          "last_updated": "2026-12-05"
         },
         {
           "id": "qwen/qwen4-35b-a3b-uncensored",
@@ -140901,6 +141208,50 @@
           "last_updated": "2026-11-10"
         },
         {
+          "id": "google/gemini-4-hydrogen",
+          "name": "Gemini 4 Hydrogen",
+          "family": "gemini",
+          "context": 1048576,
+          "max_output": 65536,
+          "cost_input": 1.5,
+          "cost_output": 7.5,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-11-12",
+          "knowledge": "2026-03",
+          "last_updated": "2026-11-12"
+        },
+        {
+          "id": "google/gemini-4-neon",
+          "name": "Gemini 4 Neon",
+          "family": "gemini",
+          "context": 1048576,
+          "max_output": 65536,
+          "cost_input": 3,
+          "cost_output": 15,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-11-18",
+          "knowledge": "2026-03",
+          "last_updated": "2026-11-18"
+        },
+        {
           "id": "moonshotai/kimi-k2.6",
           "name": "Kimi K2.6",
           "family": "kimi",
@@ -140984,7 +141335,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -141007,7 +141358,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -141255,6 +141606,28 @@
           "last_updated": "2026-07-09"
         },
         {
+          "id": "openai/gpt-5.6-terra",
+          "name": "GPT-5.6 Terra",
+          "family": "gpt-terra",
+          "context": 1050000,
+          "max_output": 128000,
+          "cost_input": 2,
+          "cost_output": 12,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-07-09",
+          "knowledge": "2026-02-16",
+          "last_updated": "2026-07-09"
+        },
+        {
           "id": "openai/gpt-6-astra",
           "name": "GPT-6 Astra",
           "family": "gpt-astra",
@@ -141406,7 +141779,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -146858,8 +147231,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 131072,
-          "cost_input": 0.1755,
-          "cost_output": 0.819,
+          "cost_input": 0.027378,
+          "cost_output": 0.8775,
           "modalities_in": [
             "text",
             "image",
@@ -148290,7 +148663,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -150211,7 +150584,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -150234,7 +150607,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -150257,7 +150630,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -150279,7 +150652,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -150301,7 +150674,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -150324,7 +150697,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -151071,7 +151444,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -151093,7 +151466,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-10",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-10"
         },
         {
@@ -155574,6 +155947,29 @@
           "release_date": "2026-09-16",
           "knowledge": "",
           "last_updated": "2026-09-20"
+        },
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "family": "subq-savant",
+          "context": 4194304,
+          "max_output": 4194304,
+          "cost_input": 0,
+          "cost_output": 0,
+          "modalities_in": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-06",
+          "knowledge": "",
+          "last_updated": "2026-12-06"
         }
       ]
     },
@@ -156563,9 +156959,9 @@
           "name": "DeepSeek Chat",
           "family": "deepseek",
           "context": 163840,
-          "max_output": 16000,
-          "cost_input": 0.2574,
-          "cost_output": 1.0287,
+          "max_output": 16384,
+          "cost_input": 0.32,
+          "cost_output": 0.89,
           "modalities_in": [
             "text"
           ],
@@ -156732,8 +157128,8 @@
           "family": "deepseek-flash",
           "context": 1048576,
           "max_output": 384000,
-          "cost_input": 0.0458,
-          "cost_output": 0.27,
+          "cost_input": 0.06,
+          "cost_output": 0.18,
           "modalities_in": [
             "text"
           ],
@@ -156775,8 +157171,8 @@
           "family": "deepseek-pro",
           "context": 1048576,
           "max_output": 393216,
-          "cost_input": 0.43278,
-          "cost_output": 1.5356,
+          "cost_input": 0.89,
+          "cost_output": 1.5069,
           "modalities_in": [
             "text"
           ],
@@ -158554,28 +158950,6 @@
           "last_updated": "2025-07-30"
         },
         {
-          "id": "mistralai/devstral-2512",
-          "name": "Devstral 2",
-          "family": "devstral",
-          "context": 262144,
-          "max_output": 209715,
-          "cost_input": 0.4,
-          "cost_output": 2,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2025-12-09",
-          "knowledge": "2025-12",
-          "last_updated": "2025-12-09"
-        },
-        {
           "id": "mistralai/ministral-14b-2512",
           "name": "Ministral 3 14B 2512",
           "family": "ministral",
@@ -158640,50 +159014,6 @@
           "release_date": "2025-12-02",
           "knowledge": "",
           "last_updated": "2025-12-02"
-        },
-        {
-          "id": "mistralai/mistral-large",
-          "name": "Mistral Large",
-          "family": "mistral-large",
-          "context": 128000,
-          "max_output": 102400,
-          "cost_input": 2,
-          "cost_output": 6,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2024-02-26",
-          "knowledge": "2024-11-30",
-          "last_updated": "2024-02-26"
-        },
-        {
-          "id": "mistralai/mistral-large-2407",
-          "name": "Mistral Large 2407",
-          "family": "mistral-large",
-          "context": 131072,
-          "max_output": 104857,
-          "cost_input": 2,
-          "cost_output": 6,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2024-07-24",
-          "knowledge": "2024-03-31",
-          "last_updated": "2024-07-24"
         },
         {
           "id": "mistralai/mistral-large-2512",
@@ -158775,28 +159105,6 @@
           "last_updated": "2024-07-18"
         },
         {
-          "id": "mistralai/mistral-saba",
-          "name": "Saba",
-          "family": "mistral",
-          "context": 32768,
-          "max_output": 26214,
-          "cost_input": 0.2,
-          "cost_output": 0.6,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2025-02-17",
-          "knowledge": "2024-09-30",
-          "last_updated": "2025-02-17"
-        },
-        {
           "id": "mistralai/mistral-small-24b-instruct-2501",
           "name": "Mistral Small 3",
           "family": "mistral-small",
@@ -158882,28 +159190,6 @@
           "release_date": "2025-06-20",
           "knowledge": "2023-10-31",
           "last_updated": "2025-06-20"
-        },
-        {
-          "id": "mistralai/mixtral-8x22b-instruct",
-          "name": "Mixtral 8x22B Instruct",
-          "family": "mixtral",
-          "context": 65536,
-          "max_output": 52428,
-          "cost_input": 2,
-          "cost_output": 6,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2024-04-17",
-          "knowledge": "2024-01-31",
-          "last_updated": "2024-04-17"
         },
         {
           "id": "mistralai/pixtral-large-2502",
@@ -159046,7 +159332,7 @@
           "context": 1048576,
           "max_output": 1048576,
           "cost_input": 0.253,
-          "cost_output": 8.8,
+          "cost_output": 8.1,
           "modalities_in": [
             "text",
             "image",
@@ -159343,69 +159629,6 @@
           "last_updated": "2026-10-15"
         },
         {
-          "id": "openai/gpt-3.5-turbo-0613",
-          "name": "GPT-3.5 Turbo (older v0613)",
-          "family": "gpt",
-          "context": 4095,
-          "max_output": 3685,
-          "cost_input": 1,
-          "cost_output": 2,
-          "modalities_in": [
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2024-01-25",
-          "knowledge": "2021-09-30",
-          "last_updated": "2024-01-25"
-        },
-        {
-          "id": "openai/gpt-3.5-turbo-16k",
-          "name": "GPT-3.5 Turbo 16k",
-          "family": "gpt",
-          "context": 16385,
-          "max_output": 4096,
-          "cost_input": 3,
-          "cost_output": 4,
-          "modalities_in": [
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2023-08-28",
-          "knowledge": "2021-09-30",
-          "last_updated": "2023-08-28"
-        },
-        {
-          "id": "openai/gpt-4",
-          "name": "GPT-4",
-          "family": "gpt",
-          "context": 8191,
-          "max_output": 4096,
-          "cost_input": 30,
-          "cost_output": 60,
-          "modalities_in": [
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2023-11-06",
-          "knowledge": "2023-11",
-          "last_updated": "2024-04-09"
-        },
-        {
           "id": "openai/gpt-4.1",
           "name": "GPT-4.1",
           "family": "gpt",
@@ -159425,7 +159648,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -159448,7 +159671,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -159471,7 +159694,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -159494,7 +159717,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -159517,7 +159740,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-05-13"
         },
         {
@@ -159540,7 +159763,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -159563,7 +159786,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -159586,7 +159809,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -159609,7 +159832,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -160625,9 +160848,9 @@
           "name": "GPT OSS 20B",
           "family": "gpt-oss",
           "context": 131072,
-          "max_output": 65536,
-          "cost_input": 0.17,
-          "cost_output": 0.36,
+          "max_output": 131072,
+          "cost_input": 0.03,
+          "cost_output": 0.13,
           "modalities_in": [
             "text"
           ],
@@ -160682,7 +160905,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -160705,7 +160928,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-10",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-10"
         },
         {
@@ -161616,8 +161839,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.109,
-          "cost_output": 0.815,
+          "cost_input": 0.113,
+          "cost_output": 0.85,
           "modalities_in": [
             "text",
             "image",
@@ -163251,8 +163474,8 @@
           "family": "glm-flash",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.15,
-          "cost_output": 0.5,
+          "cost_input": 0.225,
+          "cost_output": 0.75,
           "modalities_in": [
             "text",
             "image",
@@ -166601,7 +166824,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2023-11-06",
-          "knowledge": "2023-11",
+          "knowledge": "2023-12",
           "last_updated": "2024-04-09"
         },
         {
@@ -166646,7 +166869,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -166669,7 +166892,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -166691,7 +166914,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -166714,7 +166937,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -166736,7 +166959,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-05-13"
         },
         {
@@ -166758,7 +166981,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -166780,7 +167003,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -166803,7 +167026,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -168247,8 +168470,8 @@
           "family": "glm",
           "context": 1000000,
           "max_output": 131072,
-          "cost_input": 1.26,
-          "cost_output": 3.96,
+          "cost_input": 1.4,
+          "cost_output": 4.4,
           "modalities_in": [
             "text"
           ],
@@ -173210,7 +173433,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -173232,7 +173455,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -173254,7 +173477,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -173276,7 +173499,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -173298,7 +173521,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-08-06",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -173320,7 +173543,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -174005,7 +174228,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-05",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-12-05"
         },
         {
@@ -174027,7 +174250,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-03-19",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2025-03-19"
         },
         {
@@ -174049,7 +174272,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -174070,7 +174293,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-26",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-26"
         },
         {
@@ -174092,7 +174315,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-20",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2025-01-29"
         },
         {
@@ -174114,7 +174337,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-20",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2025-01-29"
         },
         {
@@ -174136,7 +174359,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-10",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-10"
         },
         {
@@ -174158,7 +174381,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -174179,7 +174402,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-26",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-26"
         },
         {
@@ -175733,7 +175956,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -175755,7 +175978,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -175777,7 +176000,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -175799,7 +176022,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -175821,7 +176044,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -181214,7 +181437,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -181236,7 +181459,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -181259,7 +181482,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -181282,7 +181505,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -189832,7 +190055,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -197090,7 +197313,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         }
       ]
@@ -204993,7 +205216,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-11-20",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-11-20"
         },
         {
@@ -205015,7 +205238,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -211531,7 +211754,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -211554,7 +211777,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -211577,7 +211800,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -211600,7 +211823,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -211623,7 +211846,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
@@ -211646,7 +211869,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -211669,7 +211892,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-05-13",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-08-06"
         },
         {
@@ -211692,7 +211915,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -211715,7 +211938,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2024-07-18",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-07-18"
         },
         {
@@ -213147,7 +213370,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-05",
-          "knowledge": "2023-09",
+          "knowledge": "2023-10",
           "last_updated": "2024-12-05"
         },
         {
@@ -213170,7 +213393,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -213193,7 +213416,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -213214,7 +213437,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2024-12-20",
-          "knowledge": "2024-05",
+          "knowledge": "2023-10",
           "last_updated": "2025-01-29"
         },
         {
@@ -213237,7 +213460,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-06-10",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-06-10"
         },
         {
@@ -213260,7 +213483,7 @@
           "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-16",
-          "knowledge": "2024-05",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-16"
         },
         {
@@ -216500,6 +216723,7 @@
           "modalities_in": [
             "text",
             "image",
+            "video",
             "pdf"
           ],
           "modalities_out": [
@@ -216523,6 +216747,7 @@
           "modalities_in": [
             "text",
             "image",
+            "video",
             "pdf"
           ],
           "modalities_out": [
@@ -216546,6 +216771,7 @@
           "modalities_in": [
             "text",
             "image",
+            "video",
             "pdf"
           ],
           "modalities_out": [
@@ -217005,7 +217231,8 @@
           "cost_output": 0,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -217027,7 +217254,8 @@
           "cost_output": 0,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -223660,7 +223888,7 @@
           "reasoning": false,
           "tool_call": true,
           "release_date": "2025-04-14",
-          "knowledge": "2024-04",
+          "knowledge": "2024-06",
           "last_updated": "2025-04-14"
         },
         {
