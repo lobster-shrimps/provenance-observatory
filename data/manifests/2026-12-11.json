@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.1.0",
+  "date": "2026-12-11",
+  "entries": {
+    "agent-controls/cohere-qwen/2026-12-11/grade.json": "9f746172258dd6715eaf289428a4ec8dadefaec966578764d920bf64db279266",
+    "anthropic-frontier/2026-12-11/verdict.json": "f285ae975336cb6d73b08cbbe856fa7c3dd3ebd7e73307c624a071c3bca8dd02",
+    "control-deepseek-positive/2026-12-11/verdict.json": "ac4ecb3d17bb0640ab156b3e0dafa62950c03eca8f76ebb4e4f2a97ec3ebdf46",
+    "control-openai-negative/2026-12-11/verdict.json": "00d2134eb94eaf302ef2798ab06994858c6ea9a289d0378a0afad0e30c53ced0",
+    "deepseek-direct/2026-12-11/verdict.json": "47fd0c991e68a6fef79fe08ef967b1c56476ec9b2da305a683c944ac3d20621d",
+    "moonshot-direct/2026-12-11/verdict.json": "36a7f6f5b801c14f150ecadc14dde9eab7c745a7738e15fd8052d028def668ee",
+    "openai-frontier/2026-12-11/verdict.json": "f4b9e5c2585a1cf82caa462ba1c92c59b24ea432a1c79e2c8a58c4fbccaae025"
+  },
+  "manifest_root": "76906c357a80b87e1add30232524cd51d51513a349186b70bc7ada86dd91d588"
+}
