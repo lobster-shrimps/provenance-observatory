@@ -4,7 +4,7 @@
   "source_note": "generated from models.dev (MIT, github.com/sst/models.dev), joined with corpus.py",
   "corpus_version": "2026.07.2",
   "provider_count": 330,
-  "model_count": 10099,
+  "model_count": 10100,
   "providers": [
     {
       "provider_id": "302ai",
@@ -11538,28 +11538,6 @@
           "last_updated": "2024-07-18"
         },
         {
-          "id": "openai/gpt-5",
-          "name": "GPT-5",
-          "family": "gpt",
-          "context": 400000,
-          "max_output": 128000,
-          "cost_input": 1.25,
-          "cost_output": 10,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2025-08-07",
-          "knowledge": "2024-09-30",
-          "last_updated": "2025-08-07"
-        },
-        {
           "id": "openai/gpt-5-1",
           "name": "GPT-5.1",
           "family": "gpt",
@@ -11648,72 +11626,6 @@
           "release_date": "2026-04-23",
           "knowledge": "2025-12-01",
           "last_updated": "2026-04-23"
-        },
-        {
-          "id": "openai/gpt-5-mini",
-          "name": "GPT-5 Mini",
-          "family": "gpt-mini",
-          "context": 400000,
-          "max_output": 128000,
-          "cost_input": 0.25,
-          "cost_output": 2,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2025-08-07",
-          "knowledge": "2024-05-31",
-          "last_updated": "2025-08-07"
-        },
-        {
-          "id": "openai/gpt-5-nano",
-          "name": "GPT-5 Nano",
-          "family": "gpt-nano",
-          "context": 400000,
-          "max_output": 128000,
-          "cost_input": 0.05,
-          "cost_output": 0.4,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2025-08-07",
-          "knowledge": "2024-05-31",
-          "last_updated": "2025-08-07"
-        },
-        {
-          "id": "openai/gpt-5-pro",
-          "name": "GPT-5 Pro",
-          "family": "gpt-pro",
-          "context": 400000,
-          "max_output": 272000,
-          "cost_input": 15.87,
-          "cost_output": 126.96,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2025-10-06",
-          "knowledge": "2024-09-30",
-          "last_updated": "2025-10-06"
         },
         {
           "id": "openai/gpt-5.1-codex-max",
@@ -33508,8 +33420,8 @@
           "family": "qwen",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.039,
-          "cost_output": 0.29,
+          "cost_input": 0.029,
+          "cost_output": 0.175,
           "modalities_in": [
             "text",
             "image"
@@ -57399,6 +57311,27 @@
           "last_updated": "2026-09-22"
         },
         {
+          "id": "gpt-6-luna-healthcare",
+          "name": "GPT-6 Luna Healthcare",
+          "family": "gpt-luna",
+          "context": 1050000,
+          "max_output": 128000,
+          "cost_input": 0.1,
+          "cost_output": 0.5,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": false,
+          "release_date": "2026-12-11",
+          "knowledge": "2026-05-18",
+          "last_updated": "2026-12-11"
+        },
+        {
           "id": "gpt-6-sol",
           "name": "GPT-6 Sol",
           "family": "gpt-sol",
@@ -57489,6 +57422,27 @@
           "release_date": "2026-10-26",
           "knowledge": "2026-06-01",
           "last_updated": "2026-10-26"
+        },
+        {
+          "id": "gpt-6.1-terra-healthcare",
+          "name": "GPT-6.1 Terra Healthcare",
+          "family": "gpt-terra",
+          "context": 1050000,
+          "max_output": 128000,
+          "cost_input": 1,
+          "cost_output": 5,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": false,
+          "release_date": "2026-12-11",
+          "knowledge": "2026-06-01",
+          "last_updated": "2026-12-11"
         },
         {
           "id": "gpt-6.2-astra",
@@ -57602,6 +57556,27 @@
           "open_weights": false,
           "reasoning": true,
           "tool_call": true,
+          "release_date": "2026-12-11",
+          "knowledge": "2026-05-18",
+          "last_updated": "2026-12-11"
+        },
+        {
+          "id": "gpt-6.3-astra-healthcare",
+          "name": "GPT-6.3 Astra Healthcare",
+          "family": "gpt-astra",
+          "context": 1050000,
+          "max_output": 128000,
+          "cost_input": 8,
+          "cost_output": 40,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": false,
           "release_date": "2026-12-11",
           "knowledge": "2026-05-18",
           "last_updated": "2026-12-11"
@@ -76425,8 +76400,8 @@
           "family": "ergo",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.8,
-          "cost_output": 2.4,
+          "cost_input": 0.76,
+          "cost_output": 2.28,
           "modalities_in": [
             "text"
           ],
@@ -76617,8 +76592,8 @@
           "family": "minimax-m-flash",
           "context": 1048576,
           "max_output": 524288,
-          "cost_input": 0.05,
-          "cost_output": 0.12,
+          "cost_input": 0.12,
+          "cost_output": 0.53,
           "modalities_in": [
             "text",
             "image"
@@ -77109,7 +77084,7 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.45,
+          "cost_input": 0.32,
           "cost_output": 3.2,
           "modalities_in": [
             "text",
@@ -77326,8 +77301,8 @@
           "family": "mimo-flash",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.14,
-          "cost_output": 0.28,
+          "cost_input": 0.25,
+          "cost_output": 0.27,
           "modalities_in": [
             "text",
             "image"
@@ -78638,8 +78613,8 @@
           "family": "glm",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.0069,
-          "cost_output": 2.61,
+          "cost_input": 0.5625,
+          "cost_output": 1.8,
           "modalities_in": [
             "text"
           ],
@@ -80991,7 +80966,7 @@
           "context": 1048576,
           "max_output": 1048576,
           "cost_input": 0.8,
-          "cost_output": 2.47,
+          "cost_output": 2.535,
           "modalities_in": [
             "text"
           ],
@@ -88808,9 +88783,9 @@
           "name": "DeepSeek V4.1 Flash",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 384000,
-          "cost_input": 0.05,
-          "cost_output": 0.48,
+          "max_output": 393216,
+          "cost_input": 0.0498,
+          "cost_output": 0.1992,
           "modalities_in": [
             "text",
             "image"
@@ -91010,8 +90985,8 @@
           "family": "minimax-m-flash",
           "context": 1048576,
           "max_output": 524288,
-          "cost_input": 0.1875,
-          "cost_output": 0.75,
+          "cost_input": 0.1,
+          "cost_output": 0.4,
           "modalities_in": [
             "text",
             "image",
@@ -94553,8 +94528,8 @@
           "id": "qwen/qwen3-vl-235b-a22b-instruct",
           "name": "Qwen3 VL 235B A22B Instruct",
           "family": "qwen-vl",
-          "context": 131072,
-          "max_output": 32768,
+          "context": 262144,
+          "max_output": 16384,
           "cost_input": 0.2,
           "cost_output": 0.88,
           "modalities_in": [
@@ -94920,8 +94895,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.045,
-          "cost_output": 0.335,
+          "cost_input": 0.049,
+          "cost_output": 0.37,
           "modalities_in": [
             "text",
             "image",
@@ -95075,7 +95050,7 @@
           "name": "Qwen3.8 27B",
           "family": "qwen",
           "context": 262144,
-          "max_output": 65536,
+          "max_output": 131072,
           "cost_input": 0.035,
           "cost_output": 1.5,
           "modalities_in": [
@@ -95260,8 +95235,8 @@
           "family": "qwen",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.039,
-          "cost_output": 0.29,
+          "cost_input": 0.029,
+          "cost_output": 0.175,
           "modalities_in": [
             "text",
             "image",
@@ -97473,8 +97448,8 @@
           "id": "~moonshotai/kimi-pro-latest",
           "name": "MoonshotAI: Kimi Pro Latest",
           "family": "kimi-pro",
-          "context": 1048576,
-          "max_output": 943718,
+          "context": 770000,
+          "max_output": 693000,
           "cost_input": 4,
           "cost_output": 20,
           "modalities_in": [
@@ -133066,8 +133041,8 @@
           "id": "doubao-seed-2-0-code-preview-260215",
           "name": "Doubao Seed 2.0 Code Preview",
           "family": "seed-code",
-          "context": 256000,
-          "max_output": 128000,
+          "context": 128000,
+          "max_output": 32000,
           "cost_input": 0.782,
           "cost_output": 3.893,
           "modalities_in": [
@@ -134876,7 +134851,7 @@
           "id": "inclusionai/ling-3.2-flash",
           "name": "Ling 3.2 Flash",
           "family": "ling-flash",
-          "context": 1048576,
+          "context": 262144,
           "max_output": 262144,
           "cost_input": 0.3,
           "cost_output": 0.9,
@@ -140202,7 +140177,7 @@
           "id": "qwen/qwen3.8-max",
           "name": "Qwen3.8 Max",
           "family": "qwen-max",
-          "context": 991000,
+          "context": 1000000,
           "max_output": 65536,
           "cost_input": 2,
           "cost_output": 6,
@@ -140272,7 +140247,7 @@
           "id": "qwen/qwen3.8-max:thinking",
           "name": "Qwen3.8 Max Thinking",
           "family": "qwen-max",
-          "context": 991000,
+          "context": 1000000,
           "max_output": 131072,
           "cost_input": 2,
           "cost_output": 6,
@@ -148631,7 +148606,7 @@
           "id": "nvidia/ising-calibration-1.5-31b",
           "name": "Ising Calibration 1.5 31B",
           "family": "",
-          "context": 262144,
+          "context": 131072,
           "max_output": 32768,
           "cost_input": 0,
           "cost_output": 0,
@@ -148762,7 +148737,7 @@
           "id": "nvidia/nemotron-3.5-content-safety",
           "name": "Nemotron 3.5 Content Safety",
           "family": "nemotron-safety",
-          "context": 128000,
+          "context": 131072,
           "max_output": 8192,
           "cost_input": 0,
           "cost_output": 0,
@@ -149347,8 +149322,8 @@
           "family": "gemini-flash",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.975,
-          "cost_output": 4.875,
+          "cost_input": 0.8775,
+          "cost_output": 4.3875,
           "modalities_in": [
             "text",
             "image",
@@ -149372,8 +149347,8 @@
           "family": "llama",
           "context": 128000,
           "max_output": 128000,
-          "cost_input": 0.767,
-          "cost_output": 1.027,
+          "cost_input": 0.117,
+          "cost_output": 0.3744,
           "modalities_in": [
             "text"
           ],
@@ -149437,8 +149412,8 @@
           "family": "gpt",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 6.5,
-          "cost_output": 39,
+          "cost_input": 5.85,
+          "cost_output": 35.1,
           "modalities_in": [
             "text",
             "image",
@@ -149483,8 +149458,8 @@
           "family": "qwen-coder",
           "context": 262000,
           "max_output": 65536,
-          "cost_input": 0.39,
-          "cost_output": 1.3,
+          "cost_input": 0.351,
+          "cost_output": 1.17,
           "modalities_in": [
             "text"
           ],
@@ -149504,8 +149479,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 131072,
-          "cost_input": 0.26,
-          "cost_output": 1.95,
+          "cost_input": 0.1755,
+          "cost_output": 0.819,
           "modalities_in": [
             "text",
             "image",
@@ -149527,8 +149502,8 @@
           "family": "grok",
           "context": 500000,
           "max_output": 500000,
-          "cost_input": 2.6,
-          "cost_output": 7.8,
+          "cost_input": 2.34,
+          "cost_output": 7.02,
           "modalities_in": [
             "text",
             "image"
@@ -158660,8 +158635,8 @@
           "family": "ergo",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.765,
-          "cost_output": 2.385,
+          "cost_input": 0.6375,
+          "cost_output": 1.9875,
           "modalities_in": [
             "text"
           ],
@@ -159650,9 +159625,9 @@
           "name": "DeepSeek V4.1 Flash",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 384000,
-          "cost_input": 0.05,
-          "cost_output": 0.48,
+          "max_output": 393216,
+          "cost_input": 0.0498,
+          "cost_output": 0.1992,
           "modalities_in": [
             "text",
             "image"
@@ -161862,8 +161837,8 @@
           "family": "kimi",
           "context": 1048576,
           "max_output": 1048576,
-          "cost_input": 0.192,
-          "cost_output": 15.9,
+          "cost_input": 1.5,
+          "cost_output": 7.5,
           "modalities_in": [
             "text",
             "image",
@@ -164028,9 +164003,9 @@
           "name": "Qwen3 VL 235B A22B Instruct",
           "family": "qwen-vl",
           "context": 262144,
-          "max_output": 32768,
-          "cost_input": 0.21,
-          "cost_output": 1.9,
+          "max_output": 16384,
+          "cost_input": 0.2,
+          "cost_output": 0.88,
           "modalities_in": [
             "text",
             "image"
@@ -164348,8 +164323,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.116,
-          "cost_output": 0.869,
+          "cost_input": 0.12,
+          "cost_output": 0.9,
           "modalities_in": [
             "text",
             "image",
@@ -164666,8 +164641,8 @@
           "family": "qwen",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.039,
-          "cost_output": 0.29,
+          "cost_input": 0.029,
+          "cost_output": 0.175,
           "modalities_in": [
             "text",
             "image",
@@ -165963,8 +165938,8 @@
           "family": "glm",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.007,
-          "cost_output": 5.8,
+          "cost_input": 0.62,
+          "cost_output": 2.42,
           "modalities_in": [
             "text"
           ],
@@ -166489,9 +166464,9 @@
           "name": "Kimi Pro Latest",
           "family": "kimi-pro",
           "context": 1048576,
-          "max_output": 943718,
-          "cost_input": 0.2403,
-          "cost_output": 8.1523,
+          "max_output": 693000,
+          "cost_input": 0.253,
+          "cost_output": 8.1,
           "modalities_in": [
             "text",
             "image",
@@ -170149,6 +170124,29 @@
           "release_date": "2026-11-17",
           "knowledge": "2026-06-01",
           "last_updated": "2026-11-17"
+        },
+        {
+          "id": "openai/gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
+          "family": "gpt-astra",
+          "context": 1050000,
+          "max_output": 128000,
+          "cost_input": 8,
+          "cost_output": 40,
+          "modalities_in": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-11",
+          "knowledge": "2026-05-18",
+          "last_updated": "2026-12-11"
         },
         {
           "id": "orcarouter/auto",
@@ -186702,8 +186700,8 @@
           "family": "deepseek-flash",
           "context": 1000000,
           "max_output": 384000,
-          "cost_input": 0.06,
-          "cost_output": 0.24,
+          "cost_input": 0.0498,
+          "cost_output": 0.1992,
           "modalities_in": [
             "text",
             "image"
@@ -187026,8 +187024,8 @@
           "family": "kimi",
           "context": 1048576,
           "max_output": 1048576,
-          "cost_input": 1.85,
-          "cost_output": 9.5,
+          "cost_input": 1.5,
+          "cost_output": 7.5,
           "modalities_in": [
             "text",
             "image",
@@ -189824,8 +189822,8 @@
           "family": "deepseek-flash",
           "context": 1000000,
           "max_output": 384000,
-          "cost_input": 0.2163,
-          "cost_output": 0.8652,
+          "cost_input": 0.1986561,
+          "cost_output": 0.7946244,
           "modalities_in": [
             "text",
             "image"
@@ -189846,8 +189844,8 @@
           "family": "ergo",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.9785,
-          "cost_output": 2.9355,
+          "cost_input": 0.9579,
+          "cost_output": 2.8737,
           "modalities_in": [
             "text"
           ],
@@ -190090,8 +190088,8 @@
           "family": "gemini",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 3.296,
-          "cost_output": 16.48,
+          "cost_input": 3.09,
+          "cost_output": 15.45,
           "modalities_in": [
             "text",
             "image",
@@ -190296,8 +190294,8 @@
           "family": "glm-flash",
           "context": 1000000,
           "max_output": 131072,
-          "cost_input": 0.146775,
-          "cost_output": 0.48925,
+          "cost_input": 0.15,
+          "cost_output": 0.5,
           "modalities_in": [
             "text",
             "image",
@@ -190320,8 +190318,8 @@
           "family": "glm-flash",
           "context": 1000000,
           "max_output": 131072,
-          "cost_input": 0.146775,
-          "cost_output": 0.48925,
+          "cost_input": 0.15,
+          "cost_output": 0.5,
           "modalities_in": [
             "text",
             "image",
@@ -190682,6 +190680,29 @@
           "last_updated": "2026-11-17"
         },
         {
+          "id": "gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
+          "family": "gpt-astra",
+          "context": 1050000,
+          "max_output": 128000,
+          "cost_input": 6.592,
+          "cost_output": 32.96,
+          "modalities_in": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-11",
+          "knowledge": "2026-05-18",
+          "last_updated": "2026-12-11"
+        },
+        {
           "id": "gpt-oss-20b",
           "name": "GPT OSS 20B",
           "family": "gpt-oss",
@@ -190731,8 +190752,8 @@
           "family": "kimi",
           "context": 1048576,
           "max_output": 1048576,
-          "cost_input": 2.7501,
-          "cost_output": 13.7505,
+          "cost_input": 2.781,
+          "cost_output": 13.905,
           "modalities_in": [
             "text",
             "image",
@@ -190889,8 +190910,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.19469472,
-          "cost_output": 1.4602104,
+          "cost_input": 0.199408,
+          "cost_output": 1.49556,
           "modalities_in": [
             "text",
             "image"
