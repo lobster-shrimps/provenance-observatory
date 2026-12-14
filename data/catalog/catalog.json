@@ -4,7 +4,7 @@
   "source_note": "generated from models.dev (MIT, github.com/sst/models.dev), joined with corpus.py",
   "corpus_version": "2026.07.2",
   "provider_count": 330,
-  "model_count": 10100,
+  "model_count": 10114,
   "providers": [
     {
       "provider_id": "302ai",
@@ -15041,7 +15041,8 @@
           "cost_output": 2.99373,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -30453,7 +30454,7 @@
           "name": "DeepSeek V4 Pro 0813",
           "family": "deepseek-pro",
           "context": 1048576,
-          "max_output": 262144,
+          "max_output": 384000,
           "cost_input": 1.32,
           "cost_output": 3.96,
           "modalities_in": [
@@ -34413,6 +34414,29 @@
           "last_updated": "2026-08-26"
         },
         {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "family": "kimi-pro",
+          "context": 1048576,
+          "max_output": 1048576,
+          "cost_input": 2.4,
+          "cost_output": 9.9,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-10-23",
+          "knowledge": "",
+          "last_updated": "2026-10-23"
+        },
+        {
           "id": "mistral-large-4",
           "name": "Mistral Large 4",
           "family": "mistral-large",
@@ -35671,7 +35695,8 @@
           "cost_output": 3.1,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -36688,28 +36713,6 @@
           "release_date": "2026-10-29",
           "knowledge": "",
           "last_updated": "2026-10-29"
-        },
-        {
-          "id": "@cf/cloudflare/clef-2",
-          "name": "Clef 2",
-          "family": "clef",
-          "context": 65536,
-          "max_output": 65536,
-          "cost_input": 0.24,
-          "cost_output": 0,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": false,
-          "release_date": "2026-12-10",
-          "knowledge": "",
-          "last_updated": "2026-12-10"
         },
         {
           "id": "@cf/daily-co/phonellm-mini-alpha-2",
@@ -43804,27 +43807,6 @@
           "last_updated": "2025-07-30"
         },
         {
-          "id": "deepseek-v3.2",
-          "name": "DeepSeek V3.2",
-          "family": "deepseek",
-          "context": 163840,
-          "max_output": 65536,
-          "cost_input": 0.5,
-          "cost_output": 1.499,
-          "modalities_in": [
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2025-12-01",
-          "knowledge": "2024-07",
-          "last_updated": "2025-12-01"
-        },
-        {
           "id": "deepseek-v4-flash-0731",
           "name": "DeepSeek V4 Flash 0731",
           "family": "deepseek-flash",
@@ -43915,8 +43897,8 @@
           "family": "deepseek-flash",
           "context": 1048576,
           "max_output": 384000,
-          "cost_input": 0.102,
-          "cost_output": 0.613,
+          "cost_input": 0.203,
+          "cost_output": 0.609,
           "modalities_in": [
             "text",
             "image"
@@ -44330,8 +44312,8 @@
           "family": "glm",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 1.3,
-          "cost_output": 4.2,
+          "cost_input": 1.483,
+          "cost_output": 4.448,
           "modalities_in": [
             "text"
           ],
@@ -44977,10 +44959,10 @@
           "id": "kimi-k2.6",
           "name": "Kimi K2.6",
           "family": "kimi",
-          "context": 256000,
+          "context": 262144,
           "max_output": 256000,
-          "cost_input": 0.475,
-          "cost_output": 2.97,
+          "cost_input": 1.018,
+          "cost_output": 3.574,
           "modalities_in": [
             "text",
             "image",
@@ -45000,10 +44982,10 @@
           "id": "kimi-k2.7-code",
           "name": "Kimi K2.7 Code",
           "family": "kimi-code",
-          "context": 256000,
+          "context": 262144,
           "max_output": 256000,
-          "cost_input": 0.656,
-          "cost_output": 3.3,
+          "cost_input": 0.643,
+          "cost_output": 3.574,
           "modalities_in": [
             "text",
             "image",
@@ -47229,6 +47211,28 @@
           "release_date": "2026-11-17",
           "knowledge": "2026-06-01",
           "last_updated": "2026-11-17"
+        },
+        {
+          "id": "openai/gpt-6.3-astra",
+          "name": "GPT-6.3 Astra",
+          "family": "gpt-astra",
+          "context": 1050000,
+          "max_output": 128000,
+          "cost_input": 8,
+          "cost_output": 40,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-11",
+          "knowledge": "2026-05-18",
+          "last_updated": "2026-12-11"
         },
         {
           "id": "qwen/qwen3.6-flash",
@@ -51459,8 +51463,8 @@
           "family": "inkling-small",
           "context": 1048576,
           "max_output": 262144,
-          "cost_input": 0.285,
-          "cost_output": 0.95,
+          "cost_input": 0.24,
+          "cost_output": 0.8,
           "modalities_in": [
             "text",
             "image"
@@ -51628,7 +51632,7 @@
       "models": [
         {
           "id": "deepseek-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1214",
           "family": "deepseek-flash",
           "context": 1048576,
           "max_output": 393216,
@@ -51644,9 +51648,9 @@
           "open_weights": true,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-10-17",
+          "release_date": "2026-12-14",
           "knowledge": "2025-05",
-          "last_updated": "2026-10-17"
+          "last_updated": "2026-12-14"
         },
         {
           "id": "deepseek-v4-flash",
@@ -51666,9 +51670,9 @@
           "open_weights": true,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-10-17",
+          "release_date": "2026-12-14",
           "knowledge": "2025-05",
-          "last_updated": "2026-10-17"
+          "last_updated": "2026-12-14"
         },
         {
           "id": "deepseek-v4-flash-vision-exp",
@@ -51688,9 +51692,9 @@
           "open_weights": true,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-10-17",
+          "release_date": "2026-12-14",
           "knowledge": "2025-05",
-          "last_updated": "2026-10-17"
+          "last_updated": "2026-12-14"
         },
         {
           "id": "deepseek-v4-pro",
@@ -58001,8 +58005,8 @@
           "family": "inkling-small",
           "context": 1048576,
           "max_output": 262144,
-          "cost_input": 0.285,
-          "cost_output": 0.95,
+          "cost_input": 0.24,
+          "cost_output": 0.8,
           "modalities_in": [
             "text",
             "image"
@@ -58612,8 +58616,8 @@
           "family": "minimax-m-flash",
           "context": 1048576,
           "max_output": 524288,
-          "cost_input": 0.135,
-          "cost_output": 0.54,
+          "cost_input": 0.075,
+          "cost_output": 0.3,
           "modalities_in": [
             "text",
             "image",
@@ -58652,6 +58656,27 @@
           "release_date": "2026-12-03",
           "knowledge": "",
           "last_updated": "2026-12-03"
+        },
+        {
+          "id": "minimax-m4-highspeed",
+          "name": "MiniMax-M4-Highspeed",
+          "family": "minimax-m",
+          "context": 1000000,
+          "max_output": 262144,
+          "cost_input": 1.6,
+          "cost_output": 6.2,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": false,
+          "release_date": "2026-12-14",
+          "knowledge": "",
+          "last_updated": "2026-12-14"
         },
         {
           "id": "ministral-14b",
@@ -59282,8 +59307,8 @@
           "family": "nova-lite",
           "context": 300000,
           "max_output": 10000,
-          "cost_input": 0.06,
-          "cost_output": 0.24,
+          "cost_input": 0.069,
+          "cost_output": 0.276,
           "modalities_in": [
             "text",
             "image",
@@ -59306,8 +59331,8 @@
           "family": "nova-micro",
           "context": 128000,
           "max_output": 10000,
-          "cost_input": 0.035,
-          "cost_output": 0.14,
+          "cost_input": 0.04,
+          "cost_output": 0.16,
           "modalities_in": [
             "text"
           ],
@@ -59327,8 +59352,8 @@
           "family": "nova-pro",
           "context": 300000,
           "max_output": 10000,
-          "cost_input": 0.8,
-          "cost_output": 3.2,
+          "cost_input": 0.92,
+          "cost_output": 3.68,
           "modalities_in": [
             "text",
             "image",
@@ -60159,8 +60184,8 @@
           "family": "voxtral-small",
           "context": 32768,
           "max_output": 32768,
-          "cost_input": 0.1,
-          "cost_output": 0.3,
+          "cost_input": 0.12,
+          "cost_output": 0.35,
           "modalities_in": [
             "text",
             "audio"
@@ -76400,8 +76425,8 @@
           "family": "ergo",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.76,
-          "cost_output": 2.28,
+          "cost_input": 0.75,
+          "cost_output": 2.3,
           "modalities_in": [
             "text"
           ],
@@ -76592,8 +76617,8 @@
           "family": "minimax-m-flash",
           "context": 1048576,
           "max_output": 524288,
-          "cost_input": 0.12,
-          "cost_output": 0.53,
+          "cost_input": 0.09,
+          "cost_output": 0.45,
           "modalities_in": [
             "text",
             "image"
@@ -77301,8 +77326,8 @@
           "family": "mimo-flash",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.25,
-          "cost_output": 0.27,
+          "cost_input": 0.14,
+          "cost_output": 0.28,
           "modalities_in": [
             "text",
             "image"
@@ -77514,8 +77539,8 @@
           "family": "deepseek-pro",
           "context": 1048576,
           "max_output": 393216,
-          "cost_input": 0.89,
-          "cost_output": 1.5069,
+          "cost_input": 0.762212,
+          "cost_output": 1.5625,
           "modalities_in": [
             "text"
           ],
@@ -77593,6 +77618,28 @@
           "release_date": "2026-10-17",
           "knowledge": "2025-05",
           "last_updated": "2026-10-17"
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek-flash",
+          "context": 1048576,
+          "max_output": 384000,
+          "cost_input": 0.018,
+          "cost_output": 0.45,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "2025-05",
+          "last_updated": "2026-12-14"
         },
         {
           "id": "dphn/Dolphin-Mistral-24B-Venice-Edition",
@@ -77708,8 +77755,8 @@
           "family": "gemma",
           "context": 262144,
           "max_output": 32768,
-          "cost_input": 0.0675,
-          "cost_output": 0.2025,
+          "cost_input": 0.06,
+          "cost_output": 0.26,
           "modalities_in": [
             "text",
             "image"
@@ -77988,8 +78035,8 @@
           "family": "muse-glimmer",
           "context": 131072,
           "max_output": 131072,
-          "cost_input": 0.25,
-          "cost_output": 1.1,
+          "cost_input": 0.13,
+          "cost_output": 0.9,
           "modalities_in": [
             "text",
             "image"
@@ -78656,7 +78703,7 @@
           "context": 1048576,
           "max_output": 131072,
           "cost_input": 0.0356,
-          "cost_output": 0.0784,
+          "cost_output": 0.0815,
           "modalities_in": [
             "text",
             "image"
@@ -80899,7 +80946,7 @@
           "family": "deepseek-flash",
           "context": 1048576,
           "max_output": 1048576,
-          "cost_input": 0.18,
+          "cost_input": 0.175,
           "cost_output": 0.8,
           "modalities_in": [
             "text",
@@ -80922,7 +80969,7 @@
           "context": 262144,
           "max_output": 262144,
           "cost_input": 0.9975,
-          "cost_output": 4.2,
+          "cost_output": 3.5,
           "modalities_in": [
             "text",
             "image"
@@ -80966,7 +81013,7 @@
           "context": 1048576,
           "max_output": 1048576,
           "cost_input": 0.8,
-          "cost_output": 2.535,
+          "cost_output": 2.665,
           "modalities_in": [
             "text"
           ],
@@ -80986,7 +81033,7 @@
           "family": "glm-flash",
           "context": 1048576,
           "max_output": 1048576,
-          "cost_input": 0.12,
+          "cost_input": 0.13,
           "cost_output": 0.5,
           "modalities_in": [
             "text"
@@ -85275,6 +85322,27 @@
       "provenance": null,
       "models": [
         {
+          "id": "amazon-fmr/ergo",
+          "name": "Ergo 1.0",
+          "family": "ergo",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 1,
+          "cost_output": 3,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-01",
+          "knowledge": "2026-05",
+          "last_updated": "2026-12-01"
+        },
+        {
           "id": "deepseek-ai/deepseek-v4-pro-0813",
           "name": "DeepSeek V4 Pro 0813",
           "family": "deepseek-pro",
@@ -85467,6 +85535,28 @@
           "release_date": "2026-08-14",
           "knowledge": "",
           "last_updated": "2026-08-14"
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "family": "qwen",
+          "context": 1048576,
+          "max_output": 262144,
+          "cost_input": 0.06,
+          "cost_output": 0.36,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-04",
+          "knowledge": "",
+          "last_updated": "2026-12-04"
         },
         {
           "id": "zai-org/glm-5.2",
@@ -85847,11 +85937,10 @@
           "cost_input": 0.3333,
           "cost_output": 1.67,
           "modalities_in": [
-            "text",
             "image",
-            "video",
-            "audio",
-            "pdf"
+            "pdf",
+            "text",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -86867,7 +86956,8 @@
           "cost_output": 3.33,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -88742,8 +88832,8 @@
           "family": "deepseek-pro",
           "context": 1048576,
           "max_output": 393216,
-          "cost_input": 0.89,
-          "cost_output": 1.5069,
+          "cost_input": 0.762212,
+          "cost_output": 1.5625,
           "modalities_in": [
             "text"
           ],
@@ -88783,9 +88873,9 @@
           "name": "DeepSeek V4.1 Flash",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 393216,
-          "cost_input": 0.0498,
-          "cost_output": 0.1992,
+          "max_output": 384000,
+          "cost_input": 0.05,
+          "cost_output": 0.48,
           "modalities_in": [
             "text",
             "image"
@@ -88805,7 +88895,7 @@
           "name": "DeepSeek V4.1 Flash 1017",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 393216,
+          "max_output": 384000,
           "cost_input": 0.3,
           "cost_output": 1.2,
           "modalities_in": [
@@ -88887,6 +88977,28 @@
           "release_date": "2026-10-17",
           "knowledge": "2025-05",
           "last_updated": "2026-10-17"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (new)",
+          "family": "deepseek-flash",
+          "context": 1048576,
+          "max_output": 393216,
+          "cost_input": 0.15,
+          "cost_output": 0.6,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "2025-05",
+          "last_updated": "2026-12-14"
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-fast",
@@ -90684,9 +90796,9 @@
           "name": "Muse Glimmer 30B",
           "family": "muse-glimmer",
           "context": 131072,
-          "max_output": 16384,
-          "cost_input": 0.25,
-          "cost_output": 1.1,
+          "max_output": 131072,
+          "cost_input": 0.13,
+          "cost_output": 0.9,
           "modalities_in": [
             "text",
             "image",
@@ -90985,8 +91097,8 @@
           "family": "minimax-m-flash",
           "context": 1048576,
           "max_output": 524288,
-          "cost_input": 0.1,
-          "cost_output": 0.4,
+          "cost_input": 0.15,
+          "cost_output": 0.6,
           "modalities_in": [
             "text",
             "image",
@@ -94686,8 +94798,8 @@
           "id": "qwen/qwen3.5-397b-a17b",
           "name": "Qwen3.5 397B-A17B",
           "family": "qwen",
-          "context": 262144,
-          "max_output": 81920,
+          "context": 256000,
+          "max_output": 64000,
           "cost_input": 0.36,
           "cost_output": 2.4,
           "modalities_in": [
@@ -94848,7 +94960,7 @@
           "name": "Qwen3.6 27B",
           "family": "qwen",
           "context": 262144,
-          "max_output": 65536,
+          "max_output": 81920,
           "cost_input": 0.249,
           "cost_output": 2.43,
           "modalities_in": [
@@ -94895,8 +95007,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.049,
-          "cost_output": 0.37,
+          "cost_input": 0.05,
+          "cost_output": 0.7,
           "modalities_in": [
             "text",
             "image",
@@ -95825,8 +95937,8 @@
           "family": "subq-savant",
           "context": 4194304,
           "max_output": 4194304,
-          "cost_input": 0,
-          "cost_output": 0,
+          "cost_input": 0.1,
+          "cost_output": 0.5,
           "modalities_in": [
             "text",
             "image",
@@ -96204,9 +96316,30 @@
           "open_weights": false,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-11-24",
-          "knowledge": "",
-          "last_updated": "2026-11-24"
+          "release_date": "2026-12-03",
+          "knowledge": "2026-08",
+          "last_updated": "2026-12-03"
+        },
+        {
+          "id": "upstage/solar-mini-4-5-free",
+          "name": "Upstage: Solar Mini 4.5 (free)",
+          "family": "solar-mini",
+          "context": 524288,
+          "max_output": 131072,
+          "cost_input": 0,
+          "cost_output": 0,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-03",
+          "knowledge": "2026-08",
+          "last_updated": "2026-12-03"
         },
         {
           "id": "upstage/solar-pro-4-contributor",
@@ -96734,8 +96867,8 @@
           "family": "glm",
           "context": 202752,
           "max_output": 131072,
-          "cost_input": 0.4,
-          "cost_output": 1.75,
+          "cost_input": 0.6,
+          "cost_output": 2.2,
           "modalities_in": [
             "text"
           ],
@@ -96839,8 +96972,8 @@
           "family": "glm",
           "context": 202752,
           "max_output": 131072,
-          "cost_input": 0.9394,
-          "cost_output": 2.9524,
+          "cost_input": 1.4,
+          "cost_output": 4.4,
           "modalities_in": [
             "text"
           ],
@@ -97073,6 +97206,27 @@
           "last_updated": "2026-09-23"
         },
         {
+          "id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 0,
+          "cost_output": 0,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-08-14",
+          "knowledge": "",
+          "last_updated": "2026-08-14"
+        },
+        {
           "id": "z-ai/glm-5.4",
           "name": "Z.ai: GLM 5.4",
           "family": "glm",
@@ -97215,7 +97369,7 @@
           "name": "DeepSeek: DeepSeek Flash Latest",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 384000,
+          "max_output": 393216,
           "cost_input": 0.3,
           "cost_output": 1.2,
           "modalities_in": [
@@ -97280,7 +97434,7 @@
           "name": "DeepSeek: DeepSeek V4 Flash Latest",
           "family": "deepseek",
           "context": 1048576,
-          "max_output": 943718,
+          "max_output": 384000,
           "cost_input": 0.06,
           "cost_output": 0.18,
           "modalities_in": [
@@ -97376,7 +97530,7 @@
           "name": "Google: Gemini Neon Latest",
           "family": "gemini",
           "context": 1048576,
-          "max_output": 65536,
+          "max_output": 943718,
           "cost_input": 3,
           "cost_output": 15,
           "modalities_in": [
@@ -97664,6 +97818,27 @@
             "text",
             "image",
             "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-08-19",
+          "knowledge": "",
+          "last_updated": "2026-08-19"
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
+          "name": "Z.ai: GLM Latest (free)",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 943718,
+          "cost_input": 1.4,
+          "cost_output": 4.4,
+          "modalities_in": [
+            "text"
           ],
           "modalities_out": [
             "text"
@@ -100838,6 +101013,28 @@
           "last_updated": "2026-12-03"
         },
         {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek-flash",
+          "context": 1050000,
+          "max_output": 384000,
+          "cost_input": 0.15,
+          "cost_output": 0.6,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "2025-05",
+          "last_updated": "2026-12-14"
+        },
+        {
           "id": "deepseek-v4.1-flash-abliterated",
           "name": "DeepSeek V4.1 Flash Abliterated",
           "family": "deepseek",
@@ -101846,10 +102043,10 @@
         },
         {
           "id": "glm-5.3-flashx",
-          "name": "GLM-5.3 FlashX",
-          "family": "glm",
+          "name": "GLM-5.3-FlashX",
+          "family": "glm-flash",
           "context": 1048576,
-          "max_output": 1000000,
+          "max_output": 131072,
           "cost_input": 0.37,
           "cost_output": 1.25,
           "modalities_in": [
@@ -101859,7 +102056,7 @@
           "modalities_out": [
             "text"
           ],
-          "open_weights": false,
+          "open_weights": true,
           "reasoning": true,
           "tool_call": true,
           "release_date": "2026-09-18",
@@ -103450,7 +103647,7 @@
           "modalities_out": [
             "text"
           ],
-          "open_weights": false,
+          "open_weights": true,
           "reasoning": true,
           "tool_call": true,
           "release_date": "2026-10-23",
@@ -104418,7 +104615,7 @@
         {
           "id": "qwen3-14b",
           "name": "Qwen3 14B",
-          "family": "",
+          "family": "qwen",
           "context": 16384,
           "max_output": 16384,
           "cost_input": 0.0608,
@@ -104429,8 +104626,8 @@
           "modalities_out": [
             "text"
           ],
-          "open_weights": false,
-          "reasoning": false,
+          "open_weights": true,
+          "reasoning": true,
           "tool_call": true,
           "release_date": "2025-04-28",
           "knowledge": "",
@@ -109356,8 +109553,8 @@
           "family": "deepseek-flash",
           "context": 1048576,
           "max_output": 262144,
-          "cost_input": 0.1425,
-          "cost_output": 0.57,
+          "cost_input": 0.076,
+          "cost_output": 0.285,
           "modalities_in": [
             "text",
             "image"
@@ -109378,8 +109575,8 @@
           "family": "deepseek",
           "context": 1048576,
           "max_output": 262144,
-          "cost_input": 0.1425,
-          "cost_output": 0.57,
+          "cost_input": 0.076,
+          "cost_output": 0.285,
           "modalities_in": [
             "text",
             "image"
@@ -110033,6 +110230,28 @@
           "release_date": "2026-10-17",
           "knowledge": "2025-05",
           "last_updated": "2026-10-17"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (DeepSeek)",
+          "family": "deepseek-flash",
+          "context": 1050000,
+          "max_output": 393216,
+          "cost_input": 0.15,
+          "cost_output": 0.6,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "2025-05",
+          "last_updated": "2026-12-14"
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-latest",
@@ -125040,6 +125259,28 @@
       "provenance": null,
       "models": [
         {
+          "id": "DeepSeek-Flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek-flash",
+          "context": 1000000,
+          "max_output": 393216,
+          "cost_input": 0.15,
+          "cost_output": 0.6,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "2025-05",
+          "last_updated": "2026-12-14"
+        },
+        {
           "id": "MiniMax-M2",
           "name": "MiniMax-M2",
           "family": "minimax-m",
@@ -125221,7 +125462,8 @@
           "cost_output": 3.1,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -125232,6 +125474,29 @@
           "release_date": "2026-12-03",
           "knowledge": "",
           "last_updated": "2026-12-03"
+        },
+        {
+          "id": "MiniMax-M4-Highspeed",
+          "name": "MiniMax-M4-Highspeed",
+          "family": "minimax-m",
+          "context": 1000000,
+          "max_output": 262144,
+          "cost_input": 1.6,
+          "cost_output": 6.2,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "",
+          "last_updated": "2026-12-14"
         }
       ]
     },
@@ -125246,6 +125511,28 @@
       ],
       "provenance": null,
       "models": [
+        {
+          "id": "DeepSeek-Flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek-flash",
+          "context": 1000000,
+          "max_output": 393216,
+          "cost_input": 0.1498,
+          "cost_output": 0.5993,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "2025-05",
+          "last_updated": "2026-12-14"
+        },
         {
           "id": "MiniMax-M2",
           "name": "MiniMax-M2",
@@ -125428,7 +125715,8 @@
           "cost_output": 2.9963,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -125439,6 +125727,29 @@
           "release_date": "2026-12-03",
           "knowledge": "",
           "last_updated": "2026-12-03"
+        },
+        {
+          "id": "MiniMax-M4-Highspeed",
+          "name": "MiniMax-M4-Highspeed",
+          "family": "minimax-m",
+          "context": 1000000,
+          "max_output": 262144,
+          "cost_input": 1.4981,
+          "cost_output": 5.9925,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "",
+          "last_updated": "2026-12-14"
         }
       ]
     },
@@ -125658,7 +125969,8 @@
           "cost_output": 0,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -125888,7 +126200,8 @@
           "cost_output": 0,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -134275,8 +134588,8 @@
           "family": "gemma",
           "context": 262144,
           "max_output": 131072,
-          "cost_input": 0.0675,
-          "cost_output": 0.2025,
+          "cost_input": 0.07,
+          "cost_output": 0.24,
           "modalities_in": [
             "text",
             "image",
@@ -135727,28 +136040,6 @@
           "last_updated": "2024-04-15"
         },
         {
-          "id": "minimax/minimax-01",
-          "name": "MiniMax 01",
-          "family": "minimax",
-          "context": 1000192,
-          "max_output": 16384,
-          "cost_input": 0.1394,
-          "cost_output": 1.122,
-          "modalities_in": [
-            "text",
-            "pdf"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": false,
-          "reasoning": false,
-          "tool_call": false,
-          "release_date": "2024-01-01",
-          "knowledge": "",
-          "last_updated": "2025-01-15"
-        },
-        {
           "id": "minimax/minimax-latest",
           "name": "MiniMax Latest",
           "family": "minimax-m",
@@ -135922,6 +136213,28 @@
           "release_date": "2026-12-03",
           "knowledge": "",
           "last_updated": "2026-12-03"
+        },
+        {
+          "id": "minimax/minimax-m4-highspeed",
+          "name": "MiniMax M4 Highspeed",
+          "family": "minimax",
+          "context": 1000000,
+          "max_output": 262144,
+          "cost_input": 1.6,
+          "cost_output": 6.2,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "",
+          "last_updated": "2026-12-14"
         },
         {
           "id": "mistral-code-agent-latest",
@@ -136400,8 +136713,8 @@
           "family": "kimi",
           "context": 256000,
           "max_output": 65536,
-          "cost_input": 0.662,
-          "cost_output": 2.786,
+          "cost_input": 0.8,
+          "cost_output": 3.7,
           "modalities_in": [
             "text",
             "image"
@@ -136422,8 +136735,8 @@
           "family": "kimi",
           "context": 256000,
           "max_output": 65536,
-          "cost_input": 0.662,
-          "cost_output": 2.786,
+          "cost_input": 0.8,
+          "cost_output": 3.7,
           "modalities_in": [
             "text",
             "image"
@@ -138475,72 +138788,6 @@
           "last_updated": "2026-10-30"
         },
         {
-          "id": "ornith-ai/ornith-1.5-122b",
-          "name": "Ornith 1.5 122B",
-          "family": "ornith",
-          "context": 262144,
-          "max_output": 32768,
-          "cost_input": 0.26,
-          "cost_output": 2.08,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2026-10-20",
-          "knowledge": "",
-          "last_updated": "2026-10-20"
-        },
-        {
-          "id": "ornith-ai/ornith-1.5-35b-a3b",
-          "name": "Ornith 1.5 35B",
-          "family": "ornith",
-          "context": 262144,
-          "max_output": 32768,
-          "cost_input": 0.1,
-          "cost_output": 0.4,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2026-07-29",
-          "knowledge": "",
-          "last_updated": "2026-08-20"
-        },
-        {
-          "id": "ornith-ai/ornith-1.5-35b-a3b:thinking",
-          "name": "Ornith 1.5 35B Thinking",
-          "family": "ornith",
-          "context": 262144,
-          "max_output": 32768,
-          "cost_input": 0.1,
-          "cost_output": 0.4,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2026-07-29",
-          "knowledge": "",
-          "last_updated": "2026-08-20"
-        },
-        {
           "id": "paperinstruments/ultramarine-1-flash",
           "name": "Ultramarine 1 Flash",
           "family": "ultramarine",
@@ -139825,8 +140072,8 @@
           "family": "qwen",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.15,
-          "cost_output": 0.7,
+          "cost_input": 0.2,
+          "cost_output": 1.4,
           "modalities_in": [
             "text",
             "image",
@@ -140133,8 +140380,8 @@
           "family": "qwen",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.15,
-          "cost_output": 0.7,
+          "cost_input": 0.2,
+          "cost_output": 1.4,
           "modalities_in": [
             "text",
             "image",
@@ -140870,27 +141117,6 @@
           "last_updated": "2025-04-13"
         },
         {
-          "id": "speakleash/bielik-11b-v3.0-instruct",
-          "name": "Bielik 11B v3.0",
-          "family": "",
-          "context": 32768,
-          "max_output": 32768,
-          "cost_input": 0.48,
-          "cost_output": 0.48,
-          "modalities_in": [
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": false,
-          "tool_call": true,
-          "release_date": "2026-10-15",
-          "knowledge": "",
-          "last_updated": "2026-10-15"
-        },
-        {
           "id": "stepfun/step-3.7-flash:thinking",
           "name": "Step 3.7 Flash Thinking",
           "family": "step-flash",
@@ -141587,50 +141813,6 @@
           "release_date": "2026-05-03",
           "knowledge": "",
           "last_updated": "2026-05-03"
-        },
-        {
-          "id": "xiaomi/mimo-v2.5",
-          "name": "MiMo V2.5",
-          "family": "mimo",
-          "context": 1048576,
-          "max_output": 131072,
-          "cost_input": 0.422,
-          "cost_output": 2.11,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2026-04-22",
-          "knowledge": "2024-12",
-          "last_updated": "2026-04-22"
-        },
-        {
-          "id": "xiaomi/mimo-v2.5:thinking",
-          "name": "MiMo V2.5 Thinking",
-          "family": "mimo",
-          "context": 1048576,
-          "max_output": 131072,
-          "cost_input": 0.422,
-          "cost_output": 2.11,
-          "modalities_in": [
-            "text",
-            "image"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2026-04-22",
-          "knowledge": "2024-12",
-          "last_updated": "2026-04-22"
         },
         {
           "id": "xiaomi/mimo-v2.6-flash",
@@ -149234,8 +149416,8 @@
           "family": "claude-haiku",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 0.13,
-          "cost_output": 0.65,
+          "cost_input": 0.117,
+          "cost_output": 0.585,
           "modalities_in": [
             "text",
             "image",
@@ -149257,8 +149439,8 @@
           "family": "claude-sonnet",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 2.6,
-          "cost_output": 13,
+          "cost_input": 2.34,
+          "cost_output": 11.7,
           "modalities_in": [
             "text",
             "image",
@@ -149368,8 +149550,8 @@
           "family": "minimax-m-flash",
           "context": 1000000,
           "max_output": 524288,
-          "cost_input": 0.1755,
-          "cost_output": 0.702,
+          "cost_input": 0.170625,
+          "cost_output": 0.6825,
           "modalities_in": [
             "text",
             "image",
@@ -150787,7 +150969,8 @@
           "cost_output": 3.1,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -154408,7 +154591,7 @@
         },
         {
           "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash",
           "family": "deepseek-flash",
           "context": 1000000,
           "max_output": 384000,
@@ -157410,7 +157593,7 @@
         },
         {
           "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1214",
           "family": "deepseek-flash",
           "context": 1000000,
           "max_output": 384000,
@@ -157426,9 +157609,9 @@
           "open_weights": true,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-10-17",
+          "release_date": "2026-12-14",
           "knowledge": "2025-05",
-          "last_updated": "2026-10-17"
+          "last_updated": "2026-12-14"
         },
         {
           "id": "gemini-4-argon",
@@ -158092,7 +158275,8 @@
           "cost_output": 3.1,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -159584,8 +159768,8 @@
           "family": "deepseek-pro",
           "context": 1048576,
           "max_output": 393216,
-          "cost_input": 0.89,
-          "cost_output": 1.5069,
+          "cost_input": 0.762212,
+          "cost_output": 1.5625,
           "modalities_in": [
             "text"
           ],
@@ -159625,9 +159809,9 @@
           "name": "DeepSeek V4.1 Flash",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 393216,
-          "cost_input": 0.0498,
-          "cost_output": 0.1992,
+          "max_output": 384000,
+          "cost_input": 0.05,
+          "cost_output": 0.48,
           "modalities_in": [
             "text",
             "image"
@@ -159647,9 +159831,9 @@
           "name": "DeepSeek V4.1 Flash 1017",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 393216,
-          "cost_input": 0.15,
-          "cost_output": 0.6,
+          "max_output": 384000,
+          "cost_input": 0.026,
+          "cost_output": 0.26,
           "modalities_in": [
             "text",
             "image"
@@ -159685,6 +159869,28 @@
           "release_date": "2026-10-17",
           "knowledge": "2025-05",
           "last_updated": "2026-10-17"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek-flash",
+          "context": 1048576,
+          "max_output": 393216,
+          "cost_input": 0.15,
+          "cost_output": 0.6,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "2025-05",
+          "last_updated": "2026-12-14"
         },
         {
           "id": "elorian/glimpse",
@@ -160455,8 +160661,8 @@
           "family": "gemma",
           "context": 262144,
           "max_output": 32768,
-          "cost_input": 0.0675,
-          "cost_output": 0.2025,
+          "cost_input": 0.09,
+          "cost_output": 0.27,
           "modalities_in": [
             "image",
             "text",
@@ -161137,9 +161343,9 @@
           "name": "Muse Glimmer 30B",
           "family": "muse-glimmer",
           "context": 131072,
-          "max_output": 16384,
-          "cost_input": 0.3,
-          "cost_output": 1.2,
+          "max_output": 131072,
+          "cost_input": 0.13,
+          "cost_output": 0.9,
           "modalities_in": [
             "text",
             "image"
@@ -161837,8 +162043,8 @@
           "family": "kimi",
           "context": 1048576,
           "max_output": 1048576,
-          "cost_input": 1.5,
-          "cost_output": 7.5,
+          "cost_input": 0.192,
+          "cost_output": 15.9,
           "modalities_in": [
             "text",
             "image",
@@ -161860,7 +162066,7 @@
           "family": "kimi-pro",
           "context": 1048576,
           "max_output": 770000,
-          "cost_input": 0.253,
+          "cost_input": 0.21,
           "cost_output": 8.1,
           "modalities_in": [
             "text",
@@ -162075,8 +162281,8 @@
           "family": "nemotron-lightning",
           "context": 1048576,
           "max_output": 262144,
-          "cost_input": 0.05,
-          "cost_output": 0.16,
+          "cost_input": 0.03,
+          "cost_output": 0.15,
           "modalities_in": [
             "text"
           ],
@@ -164161,9 +164367,9 @@
           "name": "Qwen3.5 397B-A17B",
           "family": "qwen",
           "context": 262144,
-          "max_output": 81920,
-          "cost_input": 0.45,
-          "cost_output": 3,
+          "max_output": 64000,
+          "cost_input": 0.6,
+          "cost_output": 3.6,
           "modalities_in": [
             "text",
             "image",
@@ -164185,8 +164391,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 40960,
-          "cost_input": 0.085,
-          "cost_output": 0.125,
+          "cost_input": 0.079,
+          "cost_output": 0.116,
           "modalities_in": [
             "text",
             "image",
@@ -164276,9 +164482,9 @@
           "name": "Qwen3.6 27B",
           "family": "qwen",
           "context": 262144,
-          "max_output": 65536,
-          "cost_input": 0.249,
-          "cost_output": 2.43,
+          "max_output": 81920,
+          "cost_input": 0.32,
+          "cost_output": 3.2,
           "modalities_in": [
             "text",
             "image",
@@ -164436,8 +164642,8 @@
           "family": "qwen-plus",
           "context": 1000000,
           "max_output": 131072,
-          "cost_input": 0.2208,
-          "cost_output": 0.8808,
+          "cost_input": 0.32,
+          "cost_output": 1.28,
           "modalities_in": [
             "text",
             "image"
@@ -164479,8 +164685,8 @@
           "family": "qwen",
           "context": 1024000,
           "max_output": 131072,
-          "cost_input": 0.06,
-          "cost_output": 1.96,
+          "cost_input": 0.035,
+          "cost_output": 1.5,
           "modalities_in": [
             "text",
             "image",
@@ -164730,7 +164936,7 @@
           "family": "beam",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.3,
+          "cost_input": 0.25,
           "cost_output": 1,
           "modalities_in": [
             "text"
@@ -165276,8 +165482,8 @@
           "family": "inkling-mini",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 0.06,
-          "cost_output": 0.24,
+          "cost_input": 0.075,
+          "cost_output": 0.3,
           "modalities_in": [
             "text",
             "image"
@@ -165812,8 +166018,8 @@
           "family": "glm",
           "context": 202752,
           "max_output": 131072,
-          "cost_input": 0.4,
-          "cost_output": 1.75,
+          "cost_input": 0.6,
+          "cost_output": 2.2,
           "modalities_in": [
             "text"
           ],
@@ -165896,8 +166102,8 @@
           "family": "glm",
           "context": 204800,
           "max_output": 131072,
-          "cost_input": 0.9394,
-          "cost_output": 2.9524,
+          "cost_input": 1.4,
+          "cost_output": 4.4,
           "modalities_in": [
             "text"
           ],
@@ -165980,8 +166186,8 @@
           "family": "glm-flash",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.074,
-          "cost_output": 0.24,
+          "cost_input": 0.042,
+          "cost_output": 0.184,
           "modalities_in": [
             "text",
             "image",
@@ -166086,6 +166292,27 @@
           "release_date": "2026-09-23",
           "knowledge": "",
           "last_updated": "2026-09-23"
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "name": "GLM 5.3 (free)",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 0,
+          "cost_output": 0,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-08-14",
+          "knowledge": "",
+          "last_updated": "2026-08-14"
         },
         {
           "id": "z-ai/glm-5.4",
@@ -166230,9 +166457,9 @@
           "name": "DeepSeek Flash Latest",
           "family": "deepseek-flash",
           "context": 1048576,
-          "max_output": 384000,
-          "cost_input": 0.026,
-          "cost_output": 0.26,
+          "max_output": 393216,
+          "cost_input": 0.15,
+          "cost_output": 0.6,
           "modalities_in": [
             "text",
             "image"
@@ -166275,8 +166502,8 @@
           "family": "deepseek",
           "context": 1048576,
           "max_output": 393216,
-          "cost_input": 0.54912,
-          "cost_output": 1.64736,
+          "cost_input": 0.55,
+          "cost_output": 2,
           "modalities_in": [
             "text"
           ],
@@ -166295,9 +166522,9 @@
           "name": "DeepSeek V4 Flash Latest",
           "family": "deepseek",
           "context": 1048576,
-          "max_output": 943718,
-          "cost_input": 0.0458,
-          "cost_output": 0.27,
+          "max_output": 384000,
+          "cost_input": 0.06,
+          "cost_output": 0.18,
           "modalities_in": [
             "text"
           ],
@@ -166391,7 +166618,7 @@
           "name": "Gemini Neon Latest",
           "family": "gemini",
           "context": 1048576,
-          "max_output": 65536,
+          "max_output": 943718,
           "cost_input": 3,
           "cost_output": 15,
           "modalities_in": [
@@ -166465,7 +166692,7 @@
           "family": "kimi-pro",
           "context": 1048576,
           "max_output": 693000,
-          "cost_input": 0.253,
+          "cost_input": 0.21,
           "cost_output": 8.1,
           "modalities_in": [
             "text",
@@ -166626,9 +166853,9 @@
           "name": "GLM Flash Latest",
           "family": "glm-flash",
           "context": 1048576,
-          "max_output": 131072,
-          "cost_input": 0.0356,
-          "cost_output": 0.0784,
+          "max_output": 943718,
+          "cost_input": 0.042,
+          "cost_output": 0.184,
           "modalities_in": [
             "text",
             "image",
@@ -166673,8 +166900,8 @@
           "family": "glm",
           "context": 1048576,
           "max_output": 943718,
-          "cost_input": 1.2,
-          "cost_output": 4,
+          "cost_input": 1.4,
+          "cost_output": 4.4,
           "modalities_in": [
             "text",
             "image",
@@ -169327,7 +169554,8 @@
           "cost_output": 3.1,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -186518,8 +186746,8 @@
           "family": "claude-fable",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 9.5,
-          "cost_output": 47.5,
+          "cost_input": 10,
+          "cost_output": 50,
           "modalities_in": [
             "text",
             "image",
@@ -186541,8 +186769,8 @@
           "family": "claude-fable",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 7.6,
-          "cost_output": 38,
+          "cost_input": 8,
+          "cost_output": 40,
           "modalities_in": [
             "text",
             "image",
@@ -186564,8 +186792,8 @@
           "family": "claude-haiku",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 0.095,
-          "cost_output": 0.475,
+          "cost_input": 0.1,
+          "cost_output": 0.5,
           "modalities_in": [
             "text",
             "image",
@@ -186587,8 +186815,8 @@
           "family": "claude-opus",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 4.75,
-          "cost_output": 23.75,
+          "cost_input": 5,
+          "cost_output": 25,
           "modalities_in": [
             "text",
             "image",
@@ -186610,8 +186838,8 @@
           "family": "claude-opus",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 3.8,
-          "cost_output": 19,
+          "cost_input": 4,
+          "cost_output": 20,
           "modalities_in": [
             "text",
             "image",
@@ -186633,8 +186861,8 @@
           "family": "claude-sonnet",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 1.9,
-          "cost_output": 9.5,
+          "cost_input": 2,
+          "cost_output": 10,
           "modalities_in": [
             "text",
             "image",
@@ -186656,8 +186884,8 @@
           "family": "claude-sonnet",
           "context": 1000000,
           "max_output": 128000,
-          "cost_input": 1.9,
-          "cost_output": 9.5,
+          "cost_input": 2,
+          "cost_output": 10,
           "modalities_in": [
             "text",
             "image",
@@ -186679,8 +186907,8 @@
           "family": "deepseek-pro",
           "context": 1000000,
           "max_output": 384000,
-          "cost_input": 0.89,
-          "cost_output": 1.5069,
+          "cost_input": 0.762212,
+          "cost_output": 1.5625,
           "modalities_in": [
             "text"
           ],
@@ -186700,8 +186928,8 @@
           "family": "deepseek-flash",
           "context": 1000000,
           "max_output": 384000,
-          "cost_input": 0.0498,
-          "cost_output": 0.1992,
+          "cost_input": 0.06,
+          "cost_output": 0.24,
           "modalities_in": [
             "text",
             "image"
@@ -186863,8 +187091,8 @@
           "family": "gpt-astra",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 9,
-          "cost_output": 45,
+          "cost_input": 10,
+          "cost_output": 50,
           "modalities_in": [
             "text",
             "image",
@@ -186886,8 +187114,8 @@
           "family": "gpt-luna",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 0.09,
-          "cost_output": 0.45,
+          "cost_input": 0.1,
+          "cost_output": 0.5,
           "modalities_in": [
             "text",
             "image",
@@ -186909,8 +187137,8 @@
           "family": "gpt-sol",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 1.8,
-          "cost_output": 9,
+          "cost_input": 2,
+          "cost_output": 10,
           "modalities_in": [
             "text",
             "image",
@@ -186932,8 +187160,8 @@
           "family": "gpt-sol",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 1.8,
-          "cost_output": 9,
+          "cost_input": 2,
+          "cost_output": 10,
           "modalities_in": [
             "text",
             "image",
@@ -186955,8 +187183,8 @@
           "family": "gpt-terra",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 0.9,
-          "cost_output": 4.5,
+          "cost_input": 1,
+          "cost_output": 5,
           "modalities_in": [
             "text",
             "image",
@@ -186978,8 +187206,8 @@
           "family": "gpt-astra",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 7.2,
-          "cost_output": 36,
+          "cost_input": 8,
+          "cost_output": 40,
           "modalities_in": [
             "text",
             "image",
@@ -187001,8 +187229,8 @@
           "family": "gpt-sol",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 1.8,
-          "cost_output": 9,
+          "cost_input": 2,
+          "cost_output": 10,
           "modalities_in": [
             "text",
             "image",
@@ -187024,8 +187252,8 @@
           "family": "kimi",
           "context": 1048576,
           "max_output": 1048576,
-          "cost_input": 1.5,
-          "cost_output": 7.5,
+          "cost_input": 1.85,
+          "cost_output": 9.5,
           "modalities_in": [
             "text",
             "image",
@@ -189844,8 +190072,8 @@
           "family": "ergo",
           "context": 1048576,
           "max_output": 131072,
-          "cost_input": 0.9579,
-          "cost_output": 2.8737,
+          "cost_input": 0.958003,
+          "cost_output": 2.874009,
           "modalities_in": [
             "text"
           ],
@@ -190088,8 +190316,8 @@
           "family": "gemini",
           "context": 1048576,
           "max_output": 65536,
-          "cost_input": 3.09,
-          "cost_output": 15.45,
+          "cost_input": 3.296,
+          "cost_output": 16.48,
           "modalities_in": [
             "text",
             "image",
@@ -190294,8 +190522,8 @@
           "family": "glm-flash",
           "context": 1000000,
           "max_output": 131072,
-          "cost_input": 0.15,
-          "cost_output": 0.5,
+          "cost_input": 0.149865,
+          "cost_output": 0.49955,
           "modalities_in": [
             "text",
             "image",
@@ -190318,8 +190546,8 @@
           "family": "glm-flash",
           "context": 1000000,
           "max_output": 131072,
-          "cost_input": 0.15,
-          "cost_output": 0.5,
+          "cost_input": 0.146775,
+          "cost_output": 0.48925,
           "modalities_in": [
             "text",
             "image",
@@ -190342,8 +190570,8 @@
           "family": "gpt",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 2.49775,
-          "cost_output": 14.9865,
+          "cost_input": 1.2875,
+          "cost_output": 7.725,
           "modalities_in": [
             "text",
             "image",
@@ -190365,8 +190593,8 @@
           "family": "gpt-mini",
           "context": 400000,
           "max_output": 128000,
-          "cost_input": 0.749325,
-          "cost_output": 4.49595,
+          "cost_input": 0.38625,
+          "cost_output": 2.3175,
           "modalities_in": [
             "text",
             "image"
@@ -190387,8 +190615,8 @@
           "family": "gpt-nano",
           "context": 400000,
           "max_output": 128000,
-          "cost_input": 0.19982,
-          "cost_output": 1.248875,
+          "cost_input": 0.103,
+          "cost_output": 0.64375,
           "modalities_in": [
             "text",
             "image"
@@ -190409,8 +190637,8 @@
           "family": "gpt",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 4.9955,
-          "cost_output": 29.973,
+          "cost_input": 2.575,
+          "cost_output": 15.45,
           "modalities_in": [
             "text",
             "image",
@@ -190432,8 +190660,8 @@
           "family": "gpt-pro",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 29.973,
-          "cost_output": 179.838,
+          "cost_input": 25.956,
+          "cost_output": 155.736,
           "modalities_in": [
             "text",
             "image",
@@ -190455,8 +190683,8 @@
           "family": "gpt-luna",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 0.19982,
-          "cost_output": 1.19892,
+          "cost_input": 0.103,
+          "cost_output": 0.618,
           "modalities_in": [
             "text",
             "image",
@@ -190478,8 +190706,8 @@
           "family": "gpt-sol",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 4.9955,
-          "cost_output": 29.973,
+          "cost_input": 4.326,
+          "cost_output": 25.956,
           "modalities_in": [
             "text",
             "image",
@@ -190501,8 +190729,8 @@
           "family": "gpt-terra",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 1.9982,
-          "cost_output": 11.9892,
+          "cost_input": 1.7304,
+          "cost_output": 10.3824,
           "modalities_in": [
             "text",
             "image",
@@ -190524,8 +190752,8 @@
           "family": "gpt-astra",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 9.991,
-          "cost_output": 49.955,
+          "cost_input": 8.652,
+          "cost_output": 43.26,
           "modalities_in": [
             "text",
             "image",
@@ -190547,8 +190775,8 @@
           "family": "gpt-luna",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 0.09991,
-          "cost_output": 0.49955,
+          "cost_input": 0.08652,
+          "cost_output": 0.4326,
           "modalities_in": [
             "text",
             "image",
@@ -190570,8 +190798,8 @@
           "family": "gpt-sol",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 1.9982,
-          "cost_output": 9.991,
+          "cost_input": 1.7304,
+          "cost_output": 8.652,
           "modalities_in": [
             "text",
             "image",
@@ -190593,8 +190821,8 @@
           "family": "gpt-sol",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 1.9982,
-          "cost_output": 9.991,
+          "cost_input": 1.7304,
+          "cost_output": 8.652,
           "modalities_in": [
             "text",
             "image",
@@ -190616,8 +190844,8 @@
           "family": "gpt-terra",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 0.9991,
-          "cost_output": 4.9955,
+          "cost_input": 0.515,
+          "cost_output": 2.575,
           "modalities_in": [
             "text",
             "image",
@@ -190639,8 +190867,8 @@
           "family": "gpt-astra",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 7.9928,
-          "cost_output": 39.964,
+          "cost_input": 4.12,
+          "cost_output": 20.6,
           "modalities_in": [
             "text",
             "image",
@@ -190662,8 +190890,8 @@
           "family": "gpt-sol",
           "context": 1050000,
           "max_output": 128000,
-          "cost_input": 1.9982,
-          "cost_output": 9.991,
+          "cost_input": 1.7304,
+          "cost_output": 8.652,
           "modalities_in": [
             "text",
             "image",
@@ -190752,8 +190980,8 @@
           "family": "kimi",
           "context": 1048576,
           "max_output": 1048576,
-          "cost_input": 2.781,
-          "cost_output": 13.905,
+          "cost_input": 2.7501,
+          "cost_output": 13.7505,
           "modalities_in": [
             "text",
             "image",
@@ -190910,8 +191138,8 @@
           "family": "qwen",
           "context": 262144,
           "max_output": 65536,
-          "cost_input": 0.199408,
-          "cost_output": 1.49556,
+          "cost_input": 0.31724,
+          "cost_output": 2.3793,
           "modalities_in": [
             "text",
             "image"
@@ -191871,6 +192099,28 @@
           "release_date": "2026-08-26",
           "knowledge": "",
           "last_updated": "2026-08-26"
+        },
+        {
+          "id": "GLM-5.4",
+          "name": "GLM-5.4",
+          "family": "glm",
+          "context": 1048576,
+          "max_output": 131072,
+          "cost_input": 1.4,
+          "cost_output": 4.4,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-11-23",
+          "knowledge": "",
+          "last_updated": "2026-11-23"
         },
         {
           "id": "Kimi-K2.7-Code",
@@ -198613,6 +198863,27 @@
       "provenance": null,
       "models": [
         {
+          "id": "hf:Amazon-FMR/Ergo",
+          "name": "Amazon Ergo",
+          "family": "ergo",
+          "context": 524288,
+          "max_output": 65536,
+          "cost_input": 1,
+          "cost_output": 3,
+          "modalities_in": [
+            "text"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-01",
+          "knowledge": "2026-05",
+          "last_updated": "2026-12-01"
+        },
+        {
           "id": "hf:Qwen/Qwen3.8-27B",
           "name": "Qwen3.8 27B",
           "family": "qwen",
@@ -199551,7 +199822,7 @@
         },
         {
           "id": "deepseek/deepseek-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1214",
           "family": "deepseek-flash",
           "context": 1000000,
           "max_output": 384000,
@@ -199567,9 +199838,9 @@
           "open_weights": true,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-10-17",
+          "release_date": "2026-12-14",
           "knowledge": "2025-05",
-          "last_updated": "2026-10-17"
+          "last_updated": "2026-12-14"
         },
         {
           "id": "glm-5-2",
@@ -199958,7 +200229,8 @@
           "cost_output": 2.996938,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -200421,7 +200693,7 @@
         },
         {
           "id": "deepseek/deepseek-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1214",
           "family": "deepseek-flash",
           "context": 1000000,
           "max_output": 384000,
@@ -200437,9 +200709,9 @@
           "open_weights": true,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-10-17",
+          "release_date": "2026-12-14",
           "knowledge": "2025-05",
-          "last_updated": "2026-10-17"
+          "last_updated": "2026-12-14"
         },
         {
           "id": "deepseek/deepseek-v4-pro",
@@ -200863,27 +201135,6 @@
           "last_updated": "2026-10-23"
         },
         {
-          "id": "mimo-v2.5-pro",
-          "name": "MiMo-V2.5-Pro",
-          "family": "mimo-pro",
-          "context": 1048576,
-          "max_output": 131072,
-          "cost_input": 0.435,
-          "cost_output": 0.87,
-          "modalities_in": [
-            "text"
-          ],
-          "modalities_out": [
-            "text"
-          ],
-          "open_weights": true,
-          "reasoning": true,
-          "tool_call": true,
-          "release_date": "2026-04-22",
-          "knowledge": "2024-12",
-          "last_updated": "2026-04-22"
-        },
-        {
           "id": "mimo-v2.6-flash",
           "name": "MiMo-V2.6-Flash",
           "family": "mimo-flash",
@@ -200985,7 +201236,8 @@
           "cost_output": 3.1,
           "modalities_in": [
             "text",
-            "image"
+            "image",
+            "video"
           ],
           "modalities_out": [
             "text"
@@ -200996,6 +201248,29 @@
           "release_date": "2026-12-03",
           "knowledge": "",
           "last_updated": "2026-12-03"
+        },
+        {
+          "id": "minimax-m4-highspeed",
+          "name": "MiniMax-M4-Highspeed",
+          "family": "minimax-m",
+          "context": 1000000,
+          "max_output": 262144,
+          "cost_input": 1.6,
+          "cost_output": 6.2,
+          "modalities_in": [
+            "text",
+            "image",
+            "video"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": false,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "",
+          "last_updated": "2026-12-14"
         },
         {
           "id": "step-5",
@@ -210107,6 +210382,28 @@
           "last_updated": "2026-06-04"
         },
         {
+          "id": "obliteratus-kimi-k3-1-pro",
+          "name": "Obliteratus Kimi K3.1 Pro",
+          "family": "kimi-pro",
+          "context": 1000000,
+          "max_output": 131072,
+          "cost_input": 2,
+          "cost_output": 10,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-09",
+          "knowledge": "",
+          "last_updated": "2026-12-14"
+        },
+        {
           "id": "olafangensan-glm-4.7-flash-heretic",
           "name": "GLM 4.7 Flash Heretic",
           "family": "glm",
@@ -213787,6 +214084,28 @@
           "release_date": "2026-11-06",
           "knowledge": "",
           "last_updated": "2026-11-06"
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "family": "deepseek-flash",
+          "context": 1048576,
+          "max_output": 384000,
+          "cost_input": 0.1,
+          "cost_output": 0.4,
+          "modalities_in": [
+            "text",
+            "image"
+          ],
+          "modalities_out": [
+            "text"
+          ],
+          "open_weights": true,
+          "reasoning": true,
+          "tool_call": true,
+          "release_date": "2026-12-14",
+          "knowledge": "2025-05",
+          "last_updated": "2026-12-14"
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-fast",
@@ -218939,12 +219258,12 @@
           "modalities_out": [
             "text"
           ],
-          "open_weights": false,
+          "open_weights": true,
           "reasoning": true,
           "tool_call": true,
-          "release_date": "2026-12-01",
-          "knowledge": "",
-          "last_updated": "2026-12-01"
+          "release_date": "2026-10-05",
+          "knowledge": "2026-06-30",
+          "last_updated": "2026-10-16"
         },
         {
           "id": "sakana/fugu-max",
@@ -219593,8 +219912,8 @@
           "family": "subq-savant",
           "context": 4194304,
           "max_output": 4194304,
-          "cost_input": 0,
-          "cost_output": 0,
+          "cost_input": 0.1,
+          "cost_output": 0.5,
           "modalities_in": [
             "text",
             "image",
